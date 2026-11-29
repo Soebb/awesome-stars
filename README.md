@@ -394,6 +394,7 @@
 
 ## Kotlin 
 
+- [mahdisml/WebImmortalGuards](https://github.com/mahdisml/WebImmortalGuards) - Experimental tool that protects you from DNS manipulation
 - [mallahyari/tiny-ava](https://github.com/mallahyari/tiny-ava) - tiny-ava: 4.5M-parameter Persian (Farsi) TTS models (PyTorch & ONNX, 24 kHz, 38-77x real-time on CPU)
 - [Soebb/Persian-spellchecker-app](https://github.com/Soebb/Persian-spellchecker-app) - An Android app for correcting Persian text with the Nevise Hugging Face Space.
 - [code3-dev/CCloud](https://github.com/code3-dev/CCloud) - Android movie streaming application — completely free and ad-free.
@@ -590,6 +591,7 @@
 
 ## Python 
 
+- [jessielw/FrameForge](https://github.com/jessielw/FrameForge) - A CLI that utilizes VapourSynth to generator frame accurate comparison images
 - [pytdbot/client](https://github.com/pytdbot/client) - Easy-to-use asynchronous TDLib wrapper for Python.
 - [zackees/template-python-rust-cmd](https://github.com/zackees/template-python-rust-cmd) - Python bindings to a rust binary / libary
 - [amirmahdialmasi/text-to-speak](https://github.com/amirmahdialmasi/text-to-speak) - This program receives and processes text, and delivers an MP3 file.
@@ -2761,11 +2763,12 @@
 
 ## Rust 
 
+- [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
 - [libracoder/kiri](https://github.com/libracoder/kiri) - A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
 - [teng-lin/rookie-cookies](https://github.com/teng-lin/rookie-cookies) - Cross-platform browser cookie extraction and decryption for Chrome, Edge, Brave, Chromium, Firefox, and Safari. Extract cookies from browser profiles and decrypt browser cookies into cookie jars using
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - A curated list of Rust code and resources.
-- [erfnemati/mirza](https://github.com/erfnemati/mirza) - Voice typing for any app
+- [erfnemati/mirza](https://github.com/erfnemati/mirza) - Open-source voice typing and speech-to-text for any app on Windows, macOS, Linux, and Android. Bring your own Soniox, OpenAI, or ElevenLabs API key.
 - [AldaronLau/pookie](https://github.com/AldaronLau/pookie) - Load cookies from your web browsers (fork of archived rookie crate)
 - [gyroflow/mp4-merge](https://github.com/gyroflow/mp4-merge) - A tool and library to losslessly join multiple .mp4 files shot with same camera and settings
 - [alenpaulvarghese/lazy-zip](https://github.com/alenpaulvarghese/lazy-zip) - Browse a remote ZIP archive by URL and download only the files you pick, using HTTP Range requests. Desktop app for Windows, macOS and Linux.
