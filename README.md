@@ -150,6 +150,7 @@
 
 ## Go 
 
+- [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData) - Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.
 - [ACAne0320/Tomoru](https://github.com/ACAne0320/Tomoru) - Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux, running locally or in the cloud.
 - [ahbanavi/sms-cleaner](https://github.com/ahbanavi/sms-cleaner) - Keeps an Android Google Messages SMS inbox clean: blocks spam, removes offers, archives notices
 - [net-merge/net-merge](https://github.com/net-merge/net-merge) - Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers
@@ -394,6 +395,7 @@
 
 ## Kotlin 
 
+- [PN-Projects/Loadify_android](https://github.com/PN-Projects/Loadify_android) - On-device video and audio saver for Android: paste a link, pick a quality, keep the file. yt-dlp + FFmpeg, no accounts, no tracking. Kotlin + Jetpack Compose.
 - [mahdisml/WebImmortalGuards](https://github.com/mahdisml/WebImmortalGuards) - Experimental tool that protects you from DNS manipulation
 - [mallahyari/tiny-ava](https://github.com/mallahyari/tiny-ava) - tiny-ava: 4.5M-parameter Persian (Farsi) TTS models (PyTorch & ONNX, 24 kHz, 38-77x real-time on CPU)
 - [Soebb/Persian-spellchecker-app](https://github.com/Soebb/Persian-spellchecker-app) - An Android app for correcting Persian text with the Nevise Hugging Face Space.
@@ -981,8 +983,8 @@
 - [djfun/audio-visualizer-python](https://github.com/djfun/audio-visualizer-python) - a little GUI tool to render visualization videos of audio files
 - [coderholic/pyradio](https://github.com/coderholic/pyradio) - Curses based internet radio player
 - [jnsougata/opentube](https://github.com/jnsougata/opentube) - Access YouTube Public Data without YouTubeAPI
-- [david-lev/pywa](https://github.com/david-lev/pywa) - 🤖 Hey there! I am using PyWa.
-- [rany2/edge-tts](https://github.com/rany2/edge-tts) - Use Microsoft Edge's online text-to-speech service from Python WITHOUT needing Microsoft Edge
+- [david-lev/pywa](https://github.com/david-lev/pywa) - 🤖 Hey there! I am using Pywa.
+- [rany2/edge-tts](https://github.com/rany2/edge-tts) - Python library and CLI for Microsoft Edge's online text-to-speech: neural voices, MP3 output, SRT subtitles. No Edge or API key needed.
 - [hynek/environ-config](https://github.com/hynek/environ-config) - Python Application Configuration With Environment Variables
 - [hynek/structlog](https://github.com/hynek/structlog) - Simple, powerful, and fast logging for Python.
 - [pikpikcu/js-finding](https://github.com/pikpikcu/js-finding) - JS Finding can be used to extract JavaScript (JS) files from either a single domain URL or a list of domains. The tool supports various extraction methods and provides additional options for file down
@@ -2763,6 +2765,8 @@
 
 ## Rust 
 
+- [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference & training for ONNX models in Rust
+- [Xnick417x/hatchzip-android](https://github.com/Xnick417x/hatchzip-android) - Hatch - Unofficial HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
 - [libracoder/kiri](https://github.com/libracoder/kiri) - A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
@@ -2869,6 +2873,7 @@
 
 ## TypeScript 
 
+- [rockbenben/subtitle-translator](https://github.com/rockbenben/subtitle-translator) - Translate a whole season of subtitles in one pass — .srt/.ass/.vtt/.lrc, 120+ languages, 27 LLM providers, timing untouched ｜ 整季字幕一次译完，时轴不动，支持 120+ 语言
 - [rojvv/rast-obsidian](https://github.com/rojvv/rast-obsidian) - 
 - [mallahyari/cilla-apps](https://github.com/mallahyari/cilla-apps) - Local-first Persian voice applications built with Cilla Mini (18.2M Persian TTS)
 - [kanilabs/Zimanyar](https://github.com/kanilabs/Zimanyar) - Offline grammar checker and teacher for Kurdish (Sorani and Kurmanji): browser extension, Linux app, CLI and web.
