@@ -150,6 +150,8 @@
 
 ## Go 
 
+- [tarampampam/video-dl-bot](https://github.com/tarampampam/video-dl-bot) - 🤖 A Telegram bot for downloading videos from various platforms directly within Telegram
+- [Incognito-Coder/passwall-android](https://github.com/Incognito-Coder/passwall-android) - OpenWrt Passwall-style transparent proxy module for Android (Magisk/KernelSU) powered by Xray-core
 - [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData) - Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.
 - [ACAne0320/Tomoru](https://github.com/ACAne0320/Tomoru) - Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux, running locally or in the cloud.
 - [ahbanavi/sms-cleaner](https://github.com/ahbanavi/sms-cleaner) - Keeps an Android Google Messages SMS inbox clean: blocks spam, removes offers, archives notices
@@ -198,6 +200,7 @@
 
 ## HTML 
 
+- [Incognito-Coder/TX-ThemeHub](https://github.com/Incognito-Coder/TX-ThemeHub) - TX-UI Panel Subscription Page Templates Designed By TX Community.
 - [mohsen-niksirat/tgexplorer](https://github.com/mohsen-niksirat/tgexplorer) - A web app to explore public Telegram channels
 - [bennyscripts/flask-file-hosting](https://github.com/bennyscripts/flask-file-hosting) - File host created in flask for one person. Great for an easy way to move files in your network.
 - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
@@ -268,6 +271,7 @@
 
 ## JavaScript 
 
+- [Incognito-Coder/tx-ui](https://github.com/Incognito-Coder/tx-ui) - Advanced Xray Panel Support Multi Protocols
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 - [mrjavadseydi/telegram-webproxy-worker](https://github.com/mrjavadseydi/telegram-webproxy-worker) - Serverless Telegram WEB proxy on Cloudflare Workers: one-click deploy, no VPS, no MTProxy
 - [HeyPuter/everything](https://github.com/HeyPuter/everything) - We're rebuilding and open-sourcing the world’s software from scratch.
@@ -395,6 +399,10 @@
 
 ## Kotlin 
 
+- [t895/DNSNet](https://github.com/t895/DNSNet) - DNS filter for Android
+- [aj3423/SpamBlocker](https://github.com/aj3423/SpamBlocker) - Android Call/SMS blocker.
+- [Soebb/ytdlp-tg-bulk-uploader](https://github.com/Soebb/ytdlp-tg-bulk-uploader) - An Android app that accepts media URLs, downloads media, and uploads the results to a Telegram channel through the official Local Bot API server. Supports uploads up to 2GB.
+- [OxygenCobalt/Auxio](https://github.com/OxygenCobalt/Auxio) - A simple, rational music player for android
 - [PN-Projects/Loadify_android](https://github.com/PN-Projects/Loadify_android) - On-device video and audio saver for Android: paste a link, pick a quality, keep the file. yt-dlp + FFmpeg, no accounts, no tracking. Kotlin + Jetpack Compose.
 - [mahdisml/WebImmortalGuards](https://github.com/mahdisml/WebImmortalGuards) - Experimental tool that protects you from DNS manipulation
 - [mallahyari/tiny-ava](https://github.com/mallahyari/tiny-ava) - tiny-ava: 4.5M-parameter Persian (Farsi) TTS models (PyTorch & ONNX, 24 kHz, 38-77x real-time on CPU)
@@ -407,7 +415,7 @@
 - [fhes-tus/Vern-TTS](https://github.com/fhes-tus/Vern-TTS) - An offline zero subscription, zero ads free TTS app for android and desktop
 - [Lanzkila/KirinDL](https://github.com/Lanzkila/KirinDL) - KirinDL - based on SealPlus. but with GalleryDL
 - [Lanzkila/KirinYT](https://github.com/Lanzkila/KirinYT) - Full-featured audio/video downloader for Android using yt-dlp
-- [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ -&gt; A modern clean interface android app to save videos, music, stories, highlights, posts, reels, images and playlists from YouTube, Instagram and 1500+ sites with zero ads, tracking, or a
+- [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ A modern, clean-interface Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1,500+ other sites in their original quality and formats.
 - [sosauce/Chocola](https://github.com/sosauce/Chocola) - 🍫 Chocola is a cute and powerful offline music player for Android!
 - [zt-Fang/EyeOpener-Translator](https://github.com/zt-Fang/EyeOpener-Translator) - Real-time speech translation for Android: a floating subtitle layer over any app. 41 languages, on-device ASR (sherpa-onnx / Vosk), offline / cloud / LLM translation.
 - [R-Dilipkumar/LiveSub-Offline-Translator](https://github.com/R-Dilipkumar/LiveSub-Offline-Translator) - LiveSub — private, offline live subtitles and translation for any app on Android. On-device speech recognition (Sherpa-ONNX) and translation (ML Kit), shown in a floating overlay.
@@ -462,6 +470,7 @@
 
 ## Others 
 
+- [zxcloli666/SoundCloud-Desktop-EN](https://github.com/zxcloli666/SoundCloud-Desktop-EN) - 🎵 The best unofficial SoundCloud desktop app for Windows, Linux & macOS | No ads | No captcha | No restrictions
 - [alphacep/awesome-speech](https://github.com/alphacep/awesome-speech) - Resources that make every language unique
 - [ishandutta2007/Awesome-Text-to-Speech](https://github.com/ishandutta2007/Awesome-Text-to-Speech) - 🎤 A curated list of the latest and most influential tools, models, and resources in the Text-to-Speech sector. 🌟 Star if you like it!  🌟
 - [ae9is/subtitle-anything](https://github.com/ae9is/subtitle-anything) - Add AI generated subtitles to any video playing in your browser!
@@ -593,6 +602,8 @@
 
 ## Python 
 
+- [ai-babai/codex-stt-bridge](https://github.com/ai-babai/codex-stt-bridge) - Speech-to-text CLI bridge for AI agents using an existing Codex/ChatGPT login — Hermes, OpenClaw, and more.
+- [oop7/YTSage](https://github.com/oop7/YTSage) - Modern desktop YouTube downloader with a clean interface. Choose from available video formats, download playlists, extract audio, fetch subtitles, and use SponsorBlock. Also supports other yt-dlp-comp
 - [jessielw/FrameForge](https://github.com/jessielw/FrameForge) - A CLI that utilizes VapourSynth to generator frame accurate comparison images
 - [pytdbot/client](https://github.com/pytdbot/client) - Easy-to-use asynchronous TDLib wrapper for Python.
 - [zackees/template-python-rust-cmd](https://github.com/zackees/template-python-rust-cmd) - Python bindings to a rust binary / libary
@@ -660,7 +671,7 @@
 - [SilentDemonSD/pyteledb](https://github.com/SilentDemonSD/pyteledb) - A Telegram-native embedded database for Telegram bots
 - [z-mio/parse_hub_bot](https://github.com/z-mio/parse_hub_bot) - Telegram 多平台聚合解析机器人
 - [nub-coders/zipper](https://github.com/nub-coders/zipper) - A Telegram bot for compressing, uncompressing, and managing files — supports password-protected ZIPs, direct link downloads, and premium storage via Razorpay.
-- [fyaz05/FileToLink](https://github.com/fyaz05/FileToLink) - Thunder - The fastest Telegram File To Link bot, built on the pyrofork platform.
+- [fyaz05/FileToLink](https://github.com/fyaz05/FileToLink) - Thunder - The fastest Telegram File To Link bot, built on the wzgram platform.
 - [ThaungThanHan/hermes-omnivoice](https://github.com/ThaungThanHan/hermes-omnivoice) - Omnivoice TTS Plugin for Hermes Agent
 - [aliasfoxkde/py7zip](https://github.com/aliasfoxkde/py7zip) - An unofficial, cross platform, lightweight and easy to use port of 7zip command line binaries (7za) for Python. Unlike other libraries, this one fully supports 7zip natively, is easy to setup/install,
 - [twwat/splitzip](https://github.com/twwat/splitzip) - Create split ZIP archives compatible with Windows Explorer, 7-Zip, and standard unzip. Pure Python, no dependencies.
@@ -730,7 +741,7 @@
 - [agapess/Gitvidsub](https://github.com/agapess/Gitvidsub) - 
 - [crackbest/V2ray-Config](https://github.com/crackbest/V2ray-Config) - Automatically fetch free V2Ray configs from Telegram channels.
 - [V2RayRoot/V2RayConfig](https://github.com/V2RayRoot/V2RayConfig) - Automatically fetch free V2Ray configs from Telegram channels.
-- [KittenML/KittenTTS](https://github.com/KittenML/KittenTTS) - Open-source State-of-the-art TTS model which runs on a CPU 😻
+- [KittenML/KittenTTS](https://github.com/KittenML/KittenTTS) - Open-source Frontier TTS and ASR 😻
 - [upekshaip/tg-ytdlp-bot](https://github.com/upekshaip/tg-ytdlp-bot) - This is a telegram deployable bot for downloading any private video files from any site (Intergrated with yt-dlp). Also can download private videos or playlists with cookies too
 - [vanshcz/bulkforward](https://github.com/vanshcz/bulkforward) - 🚀 Professional Telegram automation bot for bulk message broadcasting, auto-replies, and smart reactions. Features include DM-only mode, configurable delays, statistics tracking, and a clean UI. Built 
 - [viperadnan-git/transferit-py](https://github.com/viperadnan-git/transferit-py) - Pure-Python client for transfer.it — upload and download files via the MEGA backend, no browser required.
@@ -1436,7 +1447,7 @@
 - [DavideGalilei/gpytranslate](https://github.com/DavideGalilei/gpytranslate) - A Python3 library for translating text using Google Translate API.
 - [ShivangKakkar/googletrans](https://github.com/ShivangKakkar/googletrans) - Fork of py-googletrans to use newer versions of httpx
 - [webrecorder/pywb](https://github.com/webrecorder/pywb) - Core Python Web Archiving Toolkit for replay and recording of web archives
-- [emkademy/jumpcutter](https://github.com/emkademy/jumpcutter) - Automatically jump-cut silent parts of your videos using Python
+- [kivancyuksel/jumpcutter](https://github.com/kivancyuksel/jumpcutter) - Automatically jump-cut silent parts of your videos using Python
 - [flying-sheep/get_version](https://github.com/flying-sheep/get_version) - Automatically use the latest “vX.X.X” tag as version in your Python package
 - [rk0n/yttv](https://github.com/rk0n/yttv) - Python API for YouTubeTV
 - [SaeidJavadi/Advanced-WhatsApp-Sender](https://github.com/SaeidJavadi/Advanced-WhatsApp-Sender) - The app sends text and image messages to bulk lists in WhatsApp
@@ -2412,7 +2423,7 @@
 - [hearot/pyrubrum](https://github.com/hearot/pyrubrum) - An intuitive framework for creating Telegram bots.
 - [hearot/telegram_me](https://github.com/hearot/telegram_me) - A simple scraper for getting information from t.me links.
 - [FichteFoll/Sushi](https://github.com/FichteFoll/Sushi) - Automatic subtitle shifter based on audio
-- [samadii/ChannelAutoCaption](https://github.com/samadii/ChannelAutoCaption) - A Telegram bot to add an auto caption and button to the medias in channel (With dynamic variables support).
+- [samadii/ChannelAutoCaption](https://github.com/samadii/ChannelAutoCaption) - A Telegram bot that automatically applies a saved caption and/or inline URL button to videos, documents and audio posted in channels.
 - [madmaze/pytesseract](https://github.com/madmaze/pytesseract) - A Python wrapper for Google Tesseract
 - [teletips/filetolink](https://github.com/teletips/filetolink) - 
 - [teletips/powerful-botstatus-teletips](https://github.com/teletips/powerful-botstatus-teletips) - Easy & powerful bot to check if your all Telegram bots are working or not. This bot status bot refreshes automatically & runs for 24x7 hours.
@@ -2765,11 +2776,12 @@
 
 ## Rust 
 
+- [sp-yduck/overlaysubs](https://github.com/sp-yduck/overlaysubs) - A desktop app that transcribes and translates any audio playing on your PC in real time and shows the result as an overlay of subtitles.
 - [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference & training for ONNX models in Rust
 - [Xnick417x/hatchzip-android](https://github.com/Xnick417x/hatchzip-android) - Hatch - Unofficial HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
+- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.
 - [teng-lin/rookie-cookies](https://github.com/teng-lin/rookie-cookies) - Cross-platform browser cookie extraction and decryption for Chrome, Edge, Brave, Chromium, Firefox, and Safari. Extract cookies from browser profiles and decrypt browser cookies into cookie jars using
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - A curated list of Rust code and resources.
 - [erfnemati/mirza](https://github.com/erfnemati/mirza) - Open-source voice typing and speech-to-text for any app on Windows, macOS, Linux, and Android. Bring your own Soniox, OpenAI, or ElevenLabs API key.
@@ -2786,6 +2798,7 @@
 - [zackees/running-process](https://github.com/zackees/running-process) - A python subprocess replacement written in rust - track zombie processes, launch PTY and more
 - [persian-rust/book](https://github.com/persian-rust/book) - The Rust Programming Language Book - Persian Edition
 - [astral-sh/uv](https://github.com/astral-sh/uv) - An extremely fast Python package and project manager, written in Rust.
+- [thewh1teagle/vibe](https://github.com/thewh1teagle/vibe) - Transcribe on your own!
 - [thewh1teagle/sherpa-rs](https://github.com/thewh1teagle/sherpa-rs) - Rust bindings to https://github.com/k2-fsa/sherpa-onnx
 - [thewh1teagle/rookie](https://github.com/thewh1teagle/rookie) - Load cookies from your web browsers
 - [edrevo/dockerfile-plus](https://github.com/edrevo/dockerfile-plus) - New commands for Dockerfile
@@ -2873,6 +2886,7 @@
 
 ## TypeScript 
 
+- [XDcobra/react-native-sherpa-onnx](https://github.com/XDcobra/react-native-sherpa-onnx) - React Native TurboModule for Sherpa-ONNX offline on-device Speech Processing (STT/TTS/Diarization/VAD) completely offline on the device. Support for Android & iOS
 - [rockbenben/subtitle-translator](https://github.com/rockbenben/subtitle-translator) - Translate a whole season of subtitles in one pass — .srt/.ass/.vtt/.lrc, 120+ languages, 27 LLM providers, timing untouched ｜ 整季字幕一次译完，时轴不动，支持 120+ 语言
 - [rojvv/rast-obsidian](https://github.com/rojvv/rast-obsidian) - 
 - [mallahyari/cilla-apps](https://github.com/mallahyari/cilla-apps) - Local-first Persian voice applications built with Cilla Mini (18.2M Persian TTS)
@@ -2894,7 +2908,6 @@
 - [shabane/kamaji](https://github.com/shabane/kamaji) - find [ss, vmess, vless, trojan] config from Telegram Channels and convert theme to a Subscription Link(Even Test)
 - [bepass-org/oblivion-desktop](https://github.com/bepass-org/oblivion-desktop) - Oblivion Desktop - Unofficial Warp Client for Windows/Mac/Linux
 - [sajjadmrx/btime-desktop](https://github.com/sajjadmrx/btime-desktop) - ویجت نمایش تاریخ و آب و هوا برای سیستم عامل های ویندوز،مک، لینوکس
-- [thewh1teagle/vibe](https://github.com/thewh1teagle/vibe) - Transcribe on your own!
 - [Dokploy/dokploy](https://github.com/Dokploy/dokploy) - Open Source Alternative to Vercel, Netlify and Heroku.
 - [KnorpelSenf/link-preview-bot](https://github.com/KnorpelSenf/link-preview-bot) - Telegram bot to generate link previews for all links in messages.
 - [lucemia/typed-ffmpeg](https://github.com/lucemia/typed-ffmpeg) - Type-safe FFmpeg bindings for Python & TypeScript — filters, typing, and docs
