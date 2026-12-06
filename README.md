@@ -249,6 +249,10 @@
 
 ## Java 
 
+- [deepcodecreate/lumenstore](https://github.com/deepcodecreate/lumenstore) - Find, install and update open-source Android apps straight from their source
+- [deepcodecreate/Dc-Dns-Changer](https://github.com/deepcodecreate/Dc-Dns-Changer) - A high-speed DNS connection!
+- [deepcodecreate/Keyline](https://github.com/deepcodecreate/Keyline) - Fa , En keyboard.
+- [Soebb/FeurStagram](https://github.com/Soebb/FeurStagram) - Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.
 - [Soebb/TDLib-Insta-Bulk-Uploader](https://github.com/Soebb/TDLib-Insta-Bulk-Uploader) - An Android app for downloading Instagram posts and sending their photos and videos to a Telegram channel in batches.
 - [zmxhot/InstantCaption](https://github.com/zmxhot/InstantCaption) - Free offline AI translator for Android: low-latency speech translation, live captions and floating subtitles powered by local LLMs. 免费离线 AI 同声传译 · 本地大模型 · 低延迟字幕。NPU integration in source; public APK u
 - [w-coding/Sqlite-Browser-for-android](https://github.com/w-coding/Sqlite-Browser-for-android) - 
@@ -399,10 +403,12 @@
 
 ## Kotlin 
 
+- [florisboard/florisboard](https://github.com/florisboard/florisboard) - An open-source keyboard for Android which respects your privacy. Currently in beta.
 - [t895/DNSNet](https://github.com/t895/DNSNet) - DNS filter for Android
 - [aj3423/SpamBlocker](https://github.com/aj3423/SpamBlocker) - Android Call/SMS blocker.
 - [Soebb/ytdlp-tg-bulk-uploader](https://github.com/Soebb/ytdlp-tg-bulk-uploader) - An Android app that accepts media URLs, downloads media, and uploads the results to a Telegram channel through the official Local Bot API server. Supports uploads up to 2GB.
 - [OxygenCobalt/Auxio](https://github.com/OxygenCobalt/Auxio) - A simple, rational music player for android
+- [Xnick417x/hatchzip-android](https://github.com/Xnick417x/hatchzip-android) - Hatch - Unofficial HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
 - [PN-Projects/Loadify_android](https://github.com/PN-Projects/Loadify_android) - On-device video and audio saver for Android: paste a link, pick a quality, keep the file. yt-dlp + FFmpeg, no accounts, no tracking. Kotlin + Jetpack Compose.
 - [mahdisml/WebImmortalGuards](https://github.com/mahdisml/WebImmortalGuards) - Experimental tool that protects you from DNS manipulation
 - [mallahyari/tiny-ava](https://github.com/mallahyari/tiny-ava) - tiny-ava: 4.5M-parameter Persian (Farsi) TTS models (PyTorch & ONNX, 24 kHz, 38-77x real-time on CPU)
@@ -602,6 +608,7 @@
 
 ## Python 
 
+- [Villoh/goopdl](https://github.com/Villoh/goopdl) - Download APKs from Google Play Store with anonymous authentication
 - [ai-babai/codex-stt-bridge](https://github.com/ai-babai/codex-stt-bridge) - Speech-to-text CLI bridge for AI agents using an existing Codex/ChatGPT login — Hermes, OpenClaw, and more.
 - [oop7/YTSage](https://github.com/oop7/YTSage) - Modern desktop YouTube downloader with a clean interface. Choose from available video formats, download playlists, extract audio, fetch subtitles, and use SponsorBlock. Also supports other yt-dlp-comp
 - [jessielw/FrameForge](https://github.com/jessielw/FrameForge) - A CLI that utilizes VapourSynth to generator frame accurate comparison images
@@ -2776,9 +2783,10 @@
 
 ## Rust 
 
+- [EFForg/apkeep](https://github.com/EFForg/apkeep) - A command-line tool for downloading APK files from various sources
+- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Rust library for running small Zipformer models, trained for speech recognition on device.
 - [sp-yduck/overlaysubs](https://github.com/sp-yduck/overlaysubs) - A desktop app that transcribes and translates any audio playing on your PC in real time and shows the result as an overlay of subtitles.
 - [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference & training for ONNX models in Rust
-- [Xnick417x/hatchzip-android](https://github.com/Xnick417x/hatchzip-android) - Hatch - Unofficial HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.
