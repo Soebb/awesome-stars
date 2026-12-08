@@ -249,6 +249,7 @@
 
 ## Java 
 
+- [jarvis2f/telegram-files](https://github.com/jarvis2f/telegram-files) - A self-hosted Telegram file downloader for continuous, stable, and unattended downloads.
 - [deepcodecreate/lumenstore](https://github.com/deepcodecreate/lumenstore) - Find, install and update open-source Android apps straight from their source
 - [deepcodecreate/Dc-Dns-Changer](https://github.com/deepcodecreate/Dc-Dns-Changer) - A high-speed DNS connection!
 - [deepcodecreate/Keyline](https://github.com/deepcodecreate/Keyline) - Fa , En keyboard.
@@ -275,7 +276,7 @@
 
 ## JavaScript 
 
-- [Incognito-Coder/tx-ui](https://github.com/Incognito-Coder/tx-ui) - Advanced Xray Panel Support Multi Protocols
+- [Incognito-Coder/tx-ui](https://github.com/Incognito-Coder/tx-ui) - Advanced Xray Panel Support Multi Protocols and External Nodes
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 - [mrjavadseydi/telegram-webproxy-worker](https://github.com/mrjavadseydi/telegram-webproxy-worker) - Serverless Telegram WEB proxy on Cloudflare Workers: one-click deploy, no VPS, no MTProxy
 - [HeyPuter/everything](https://github.com/HeyPuter/everything) - We're rebuilding and open-sourcing the world’s software from scratch.
@@ -403,12 +404,12 @@
 
 ## Kotlin 
 
+- [Ahmed-Abousaif/Omnidroid](https://github.com/Ahmed-Abousaif/Omnidroid) - All in one emulator on Android!
 - [florisboard/florisboard](https://github.com/florisboard/florisboard) - An open-source keyboard for Android which respects your privacy. Currently in beta.
 - [t895/DNSNet](https://github.com/t895/DNSNet) - DNS filter for Android
 - [aj3423/SpamBlocker](https://github.com/aj3423/SpamBlocker) - Android Call/SMS blocker.
 - [Soebb/ytdlp-tg-bulk-uploader](https://github.com/Soebb/ytdlp-tg-bulk-uploader) - An Android app that accepts media URLs, downloads media, and uploads the results to a Telegram channel through the official Local Bot API server. Supports uploads up to 2GB.
 - [OxygenCobalt/Auxio](https://github.com/OxygenCobalt/Auxio) - A simple, rational music player for android
-- [Xnick417x/hatchzip-android](https://github.com/Xnick417x/hatchzip-android) - Hatch - Unofficial HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
 - [PN-Projects/Loadify_android](https://github.com/PN-Projects/Loadify_android) - On-device video and audio saver for Android: paste a link, pick a quality, keep the file. yt-dlp + FFmpeg, no accounts, no tracking. Kotlin + Jetpack Compose.
 - [mahdisml/WebImmortalGuards](https://github.com/mahdisml/WebImmortalGuards) - Experimental tool that protects you from DNS manipulation
 - [mallahyari/tiny-ava](https://github.com/mallahyari/tiny-ava) - tiny-ava: 4.5M-parameter Persian (Farsi) TTS models (PyTorch & ONNX, 24 kHz, 38-77x real-time on CPU)
@@ -608,6 +609,8 @@
 
 ## Python 
 
+- [officialasishkumar/pyfloor](https://github.com/officialasishkumar/pyfloor) - Does your package really run on the oldest Python its requires-python claims? A check of the top 2,000 PyPI projects
+- [Soebb/PyWebPDF](https://github.com/Soebb/PyWebPDF) - A small asynchronous Python library and CLI for converting webpages or HTML into PDF using Playwright and Chromium.
 - [Villoh/goopdl](https://github.com/Villoh/goopdl) - Download APKs from Google Play Store with anonymous authentication
 - [ai-babai/codex-stt-bridge](https://github.com/ai-babai/codex-stt-bridge) - Speech-to-text CLI bridge for AI agents using an existing Codex/ChatGPT login — Hermes, OpenClaw, and more.
 - [oop7/YTSage](https://github.com/oop7/YTSage) - Modern desktop YouTube downloader with a clean interface. Choose from available video formats, download playlists, extract audio, fetch subtitles, and use SponsorBlock. Also supports other yt-dlp-comp
@@ -741,7 +744,6 @@
 - [pwaller/pyfiglet](https://github.com/pwaller/pyfiglet) - An implementation of figlet written in Python
 - [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) - High-Quality Voice Cloning TTS for 600+ Languages
 - [Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio) - A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon.
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) - VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 - [devgaganin/devgagantools](https://github.com/devgaganin/devgagantools) - This repository aimed to be fast uploading and fast downloading via Telethon (user and bots both supported)
 - [alltechdev/gplay-apk-downloader](https://github.com/alltechdev/gplay-apk-downloader) - Download APK files directly from Google Play Store.
 - [Garton/translategrambot](https://github.com/Garton/translategrambot) - 🌐 Sophisticated Telegram translator bot with automatic language detection, 50+ language pairs, and Helsinki-NLP models. Built with FastAPI, aiogram, and transformers.
@@ -2787,6 +2789,7 @@
 - [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Rust library for running small Zipformer models, trained for speech recognition on device.
 - [sp-yduck/overlaysubs](https://github.com/sp-yduck/overlaysubs) - A desktop app that transcribes and translates any audio playing on your PC in real time and shows the result as an overlay of subtitles.
 - [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference & training for ONNX models in Rust
+- [Xnick417x/hatchzip-android](https://github.com/Xnick417x/hatchzip-android) - Hatch - Unofficial HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.
@@ -2895,7 +2898,7 @@
 ## TypeScript 
 
 - [XDcobra/react-native-sherpa-onnx](https://github.com/XDcobra/react-native-sherpa-onnx) - React Native TurboModule for Sherpa-ONNX offline on-device Speech Processing (STT/TTS/Diarization/VAD) completely offline on the device. Support for Android & iOS
-- [rockbenben/subtitle-translator](https://github.com/rockbenben/subtitle-translator) - Translate a whole season of subtitles in one pass — .srt/.ass/.vtt/.lrc, 120+ languages, 27 LLM providers, timing untouched ｜ 整季字幕一次译完，时轴不动，支持 120+ 语言
+- [rockbenben/subtitle-translator](https://github.com/rockbenben/subtitle-translator) - Translate a whole season of subtitles in one pass — .srt/.ass/.vtt/.lrc, 130+ languages, 28 LLM providers, timing untouched ｜ 整季字幕一次译完，时轴不动，支持 130+ 语言
 - [rojvv/rast-obsidian](https://github.com/rojvv/rast-obsidian) - 
 - [mallahyari/cilla-apps](https://github.com/mallahyari/cilla-apps) - Local-first Persian voice applications built with Cilla Mini (18.2M Persian TTS)
 - [kanilabs/Zimanyar](https://github.com/kanilabs/Zimanyar) - Offline grammar checker and teacher for Kurdish (Sorani and Kurmanji): browser extension, Linux app, CLI and web.
