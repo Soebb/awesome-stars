@@ -92,6 +92,7 @@
 
 ## C++ 
 
+- [Soebb/deepspeech](https://github.com/Soebb/deepspeech) - 
 - [omicronapps/7-Zip-JBinding-4Android](https://github.com/omicronapps/7-Zip-JBinding-4Android) - Android Java wrapper for 7z archiver engine
 - [iMiKED/apk-icon-editor](https://github.com/iMiKED/apk-icon-editor) - APK editor to easily change APK icons, name and version (fork)
 - [handy-computer/transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) - ggml speech-to-text inference for 16+ model families
@@ -150,6 +151,7 @@
 
 ## Go 
 
+- [Sir-MmD/dns-ui](https://github.com/Sir-MmD/dns-ui) - Smart DNS server panel
 - [tarampampam/video-dl-bot](https://github.com/tarampampam/video-dl-bot) - 🤖 A Telegram bot for downloading videos from various platforms directly within Telegram
 - [Incognito-Coder/passwall-android](https://github.com/Incognito-Coder/passwall-android) - OpenWrt Passwall-style transparent proxy module for Android (Magisk/KernelSU) powered by Xray-core
 - [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData) - Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.
@@ -404,6 +406,7 @@
 
 ## Kotlin 
 
+- [Sir-MmD/dataproxy](https://github.com/Sir-MmD/dataproxy) - Turn your Android phone into a SOCKS5 proxy whose traffic always goes out over mobile data
 - [Ahmed-Abousaif/Omnidroid](https://github.com/Ahmed-Abousaif/Omnidroid) - All in one emulator on Android!
 - [florisboard/florisboard](https://github.com/florisboard/florisboard) - An open-source keyboard for Android which respects your privacy. Currently in beta.
 - [t895/DNSNet](https://github.com/t895/DNSNet) - DNS filter for Android
@@ -509,6 +512,7 @@
 - [karim23657/ParsiGoo](https://github.com/karim23657/ParsiGoo) - ParsiGoo is a Persian multispeaker dataset for text-to-speech purposes. It includes recordings from different speakers and is designed to be used for training and evaluating text-to-speech models.
 - [mmasoudih/javascript.info](https://github.com/mmasoudih/javascript.info) - آموزش جاوا اسکریپت به صورت فارسی از مقدماتی تا پیشرفته
 - [persiandataset/PersianSpeech](https://github.com/persiandataset/PersianSpeech) - Persian ASR dataset
+- [mvdctop/Movie_Data_Capture](https://github.com/mvdctop/Movie_Data_Capture) - AI local media metadata crawler
 - [humanloop/awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) - Curated list of awesome tools, demos, docs for ChatGPT and GPT-3
 - [MEgooneh/awesome-Iran-datasets](https://github.com/MEgooneh/awesome-Iran-datasets) - Iranian/Persian Datasets. دیتاست‌های فارسی و ایرانی
 - [yazdan/career-path](https://github.com/yazdan/career-path) - اینجا سعی دارد با کمک دیگران به شما کمک کند که چگونه مسیر شغلی خود را انتخاب کنید
@@ -609,6 +613,8 @@
 
 ## Python 
 
+- [iw4p/ketab-ocr](https://github.com/iw4p/ketab-ocr) - Ketab OCR – fast, accurate OCR for printed Persian text lines
+- [nikopueringer/CorridorKey2.0](https://github.com/nikopueringer/CorridorKey2.0) - Corridor Key 2.0 for all your green and blue screen needs
 - [officialasishkumar/pyfloor](https://github.com/officialasishkumar/pyfloor) - Does your package really run on the oldest Python its requires-python claims? A check of the top 2,000 PyPI projects
 - [Soebb/PyWebPDF](https://github.com/Soebb/PyWebPDF) - A small asynchronous Python library and CLI for converting webpages or HTML into PDF using Playwright and Chromium.
 - [Villoh/goopdl](https://github.com/Villoh/goopdl) - Download APKs from Google Play Store with anonymous authentication
@@ -662,7 +668,7 @@
 - [nutuzar/nErase](https://github.com/nutuzar/nErase) - A portable desktop tool to blur and remove hardcoded subtitles from videos using PySide6, VapourSynth, and FFmpeg.
 - [op200/EasyRip](https://github.com/op200/EasyRip) - Python script used to process media.  (batch processing, encode, mux, subtitle & font subset)
 - [SoroushImanian/HaveIT](https://github.com/SoroushImanian/HaveIT) - An intelligent, self-hosted audio assistant for Telegram. Delivers high-fidelity 320kbps MP3s with smart metadata and cover art, powered by a secure network tunneling layer for maximum reliability.
-- [gazzy-source/all-media-downloader](https://github.com/gazzy-source/all-media-downloader) - Guided multi-platform Telegram media downloader by Gazzy Labs — video, audio, images, subtitles from 1000+ sites
+- [gazzylabs/all-media-downloader](https://github.com/gazzylabs/all-media-downloader) - Guided multi-platform Telegram media downloader by Gazzy Labs — video, audio, images, subtitles from 1000+ sites
 - [soymadip/quikrun](https://github.com/soymadip/quikrun) - Run Your code without hassle
 - [mehdihoore/linguascribe-bot](https://github.com/mehdihoore/linguascribe-bot) - Telegram bot for Persian audio/video transcription, translation, SRT subtitles, and exam-prep summarization using Gemini.
 - [thevahidal/jake](https://github.com/thevahidal/jake) - 🚀 Effortlessly create and deploy your own one-link website on GitHub. A free Linktree alternative.
@@ -744,6 +750,7 @@
 - [pwaller/pyfiglet](https://github.com/pwaller/pyfiglet) - An implementation of figlet written in Python
 - [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) - High-Quality Voice Cloning TTS for 600+ Languages
 - [Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio) - A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon.
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) - VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 - [devgaganin/devgagantools](https://github.com/devgaganin/devgagantools) - This repository aimed to be fast uploading and fast downloading via Telethon (user and bots both supported)
 - [alltechdev/gplay-apk-downloader](https://github.com/alltechdev/gplay-apk-downloader) - Download APK files directly from Google Play Store.
 - [Garton/translategrambot](https://github.com/Garton/translategrambot) - 🌐 Sophisticated Telegram translator bot with automatic language detection, 50+ language pairs, and Helsinki-NLP models. Built with FastAPI, aiogram, and transformers.
@@ -1058,7 +1065,6 @@
 - [amirhoseinsb/Cloud_Player_V2](https://github.com/amirhoseinsb/Cloud_Player_V2) - You can use the cloudplayer tool to listen to the music of the singer you want without going to a specific website and at a very high speed.
 - [viperadnan-git/bdsm-typer](https://github.com/viperadnan-git/bdsm-typer) - Auto typing tool to paste texts on software where pasting text is not allowed. Made for desktop.
 - [m1guelpf/yt-whisper](https://github.com/m1guelpf/yt-whisper) - Using OpenAI's Whisper to automatically generate YouTube subtitles
-- [mvdctop/Movie_Data_Capture](https://github.com/mvdctop/Movie_Data_Capture) - MDC - The AI local media metadata crawler
 - [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) - The world's simplest facial recognition api for Python and the command line
 - [PrefectHQ/marvin](https://github.com/PrefectHQ/marvin) - an ambient intelligence library
 - [Textualize/frogmouth](https://github.com/Textualize/frogmouth) - A Markdown browser for your terminal
@@ -2762,7 +2768,7 @@
 - [cbrgm/telegram-robot-rss](https://github.com/cbrgm/telegram-robot-rss) - A clean and easy to use RSS Newsfeed Bot for fabulous Telegram Messenger App! :robot: :envelope: :heart:
 - [mrcentimetre/gpytranslator-bot](https://github.com/mrcentimetre/gpytranslator-bot) - Pyrogram translate telegram bot using GpyTranslate Library.
 - [ijustbsd/watermark-telegram-bot](https://github.com/ijustbsd/watermark-telegram-bot) - 
-- [samadii/ChannelAutoCopy](https://github.com/samadii/ChannelAutoCopy) - A Script to automate fowarding all new messages from one/many channel(s) to another channel(s), without the forwarded tag.
+- [samadii/ChannelAutoCopy](https://github.com/samadii/ChannelAutoCopy) - A lightweight Telegram channel copier built with Telethon. It copies posts without the forwarded label and supports multiple source and destination channels. (past + live mode)
 - [samadii/remove-all-members](https://github.com/samadii/remove-all-members) - A simple telegram bot for remove all members from group or channel.
 - [samadii/Archive-bot](https://github.com/samadii/Archive-bot) - A telegram bot that allows compression of multiple files into a ZIP archive
 - [samadii/zip_files_bot](https://github.com/samadii/zip_files_bot) - A simple telegram bot that takes a list of files sent by the user and returns them zipped.
