@@ -35,6 +35,7 @@
 - [Ruby](#ruby)
 - [Rust](#rust)
 - [SCSS](#scss)
+- [SWIG](#swig)
 - [Shell](#shell)
 - [Smalltalk](#smalltalk)
 - [Svelte](#svelte)
@@ -92,7 +93,6 @@
 
 ## C++ 
 
-- [Soebb/deepspeech](https://github.com/Soebb/deepspeech) - 
 - [omicronapps/7-Zip-JBinding-4Android](https://github.com/omicronapps/7-Zip-JBinding-4Android) - Android Java wrapper for 7z archiver engine
 - [iMiKED/apk-icon-editor](https://github.com/iMiKED/apk-icon-editor) - APK editor to easily change APK icons, name and version (fork)
 - [handy-computer/transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) - ggml speech-to-text inference for 16+ model families
@@ -278,6 +278,7 @@
 
 ## JavaScript 
 
+- [gildas-lormeau/SingleFile](https://github.com/gildas-lormeau/SingleFile) - Web Extension for saving a faithful copy of a complete web page in a single HTML file
 - [Incognito-Coder/tx-ui](https://github.com/Incognito-Coder/tx-ui) - Advanced Xray Panel Support Multi Protocols and External Nodes
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 - [mrjavadseydi/telegram-webproxy-worker](https://github.com/mrjavadseydi/telegram-webproxy-worker) - Serverless Telegram WEB proxy on Cloudflare Workers: one-click deploy, no VPS, no MTProxy
@@ -406,6 +407,7 @@
 
 ## Kotlin 
 
+- [kyra-labs/pingogram-android](https://github.com/kyra-labs/pingogram-android) - Pingogram: a fast, private client for your Telegram account in Material 3 Expressive design. Kotlin, Jetpack Compose and TDLib. No ads, no analytics. Unofficial, not affiliated with Telegram. GPL-3.0.
 - [Sir-MmD/dataproxy](https://github.com/Sir-MmD/dataproxy) - Turn your Android phone into a SOCKS5 proxy whose traffic always goes out over mobile data
 - [Ahmed-Abousaif/Omnidroid](https://github.com/Ahmed-Abousaif/Omnidroid) - All in one emulator on Android!
 - [florisboard/florisboard](https://github.com/florisboard/florisboard) - An open-source keyboard for Android which respects your privacy. Currently in beta.
@@ -512,7 +514,7 @@
 - [karim23657/ParsiGoo](https://github.com/karim23657/ParsiGoo) - ParsiGoo is a Persian multispeaker dataset for text-to-speech purposes. It includes recordings from different speakers and is designed to be used for training and evaluating text-to-speech models.
 - [mmasoudih/javascript.info](https://github.com/mmasoudih/javascript.info) - آموزش جاوا اسکریپت به صورت فارسی از مقدماتی تا پیشرفته
 - [persiandataset/PersianSpeech](https://github.com/persiandataset/PersianSpeech) - Persian ASR dataset
-- [mvdctop/Movie_Data_Capture](https://github.com/mvdctop/Movie_Data_Capture) - AI local media metadata crawler
+- [mvdctop/Movie_Data_Capture](https://github.com/mvdctop/Movie_Data_Capture) - AI movie metadata crawler
 - [humanloop/awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) - Curated list of awesome tools, demos, docs for ChatGPT and GPT-3
 - [MEgooneh/awesome-Iran-datasets](https://github.com/MEgooneh/awesome-Iran-datasets) - Iranian/Persian Datasets. دیتاست‌های فارسی و ایرانی
 - [yazdan/career-path](https://github.com/yazdan/career-path) - اینجا سعی دارد با کمک دیگران به شما کمک کند که چگونه مسیر شغلی خود را انتخاب کنید
@@ -613,6 +615,10 @@
 
 ## Python 
 
+- [littlebearapps/untether](https://github.com/littlebearapps/untether) - Run your coding agents from Telegram. A bridge for Claude Code, Codex, OpenCode, Pi and Antigravity CLI: send tasks by text or voice, watch them work and approve changes from your phone.
+- [HanuTyagi/TeleCopy](https://github.com/HanuTyagi/TeleCopy) - TeleCopy - Telegram Message Cloner & Auto-Forwarding
+- [prono69/goon-bot](https://github.com/prono69/goon-bot) - Will update later
+- [SysAdminDoc/VideoSubtitleRemover](https://github.com/SysAdminDoc/VideoSubtitleRemover) - Remove hard-coded subtitles and visible text from video, locally. Windows app with OCR, frame-aware inpainting, mask review, and CPU/NVIDIA builds.
 - [iw4p/ketab-ocr](https://github.com/iw4p/ketab-ocr) - Ketab OCR – fast, accurate OCR for printed Persian text lines
 - [nikopueringer/CorridorKey2.0](https://github.com/nikopueringer/CorridorKey2.0) - Corridor Key 2.0 for all your green and blue screen needs
 - [officialasishkumar/pyfloor](https://github.com/officialasishkumar/pyfloor) - Does your package really run on the oldest Python its requires-python claims? A check of the top 2,000 PyPI projects
@@ -754,7 +760,6 @@
 - [devgaganin/devgagantools](https://github.com/devgaganin/devgagantools) - This repository aimed to be fast uploading and fast downloading via Telethon (user and bots both supported)
 - [alltechdev/gplay-apk-downloader](https://github.com/alltechdev/gplay-apk-downloader) - Download APK files directly from Google Play Store.
 - [Garton/translategrambot](https://github.com/Garton/translategrambot) - 🌐 Sophisticated Telegram translator bot with automatic language detection, 50+ language pairs, and Helsinki-NLP models. Built with FastAPI, aiogram, and transformers.
-- [agapess/Gitvidsub](https://github.com/agapess/Gitvidsub) - 
 - [crackbest/V2ray-Config](https://github.com/crackbest/V2ray-Config) - Automatically fetch free V2Ray configs from Telegram channels.
 - [V2RayRoot/V2RayConfig](https://github.com/V2RayRoot/V2RayConfig) - Automatically fetch free V2Ray configs from Telegram channels.
 - [KittenML/KittenTTS](https://github.com/KittenML/KittenTTS) - Open-source Frontier TTS and ASR 😻
@@ -765,7 +770,6 @@
 - [tddschn/poetry-add-requirements.txt](https://github.com/tddschn/poetry-add-requirements.txt) - Add dependencies specified in requirements.txt file(s) to your Poetry or UV project
 - [AnshumanPM/Stream-Site-Backend](https://github.com/AnshumanPM/Stream-Site-Backend) - Website which can stream videos directly on the browser.
 - [srezasm/farsi-asr-dataset](https://github.com/srezasm/farsi-asr-dataset) - A collection of scripts and codes used to collect the largest ASR datasets for Farsi language.
-- [TorhamDev/Torham-personal-website](https://github.com/TorhamDev/Torham-personal-website) - https://torham.tech
 - [SepehrRasouli/clean-code-python](https://github.com/SepehrRasouli/clean-code-python) - :bathtub: Clean Code concepts adapted for Python
 - [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) - ALL IN ONE Hacking Tool For Hackers
 - [Sirozha1337/faster-auto-subtitle](https://github.com/Sirozha1337/faster-auto-subtitle) - Automatically generate, translate and overlay subtitles for any video.
@@ -1010,7 +1014,7 @@
 - [djfun/audio-visualizer-python](https://github.com/djfun/audio-visualizer-python) - a little GUI tool to render visualization videos of audio files
 - [coderholic/pyradio](https://github.com/coderholic/pyradio) - Curses based internet radio player
 - [jnsougata/opentube](https://github.com/jnsougata/opentube) - Access YouTube Public Data without YouTubeAPI
-- [david-lev/pywa](https://github.com/david-lev/pywa) - 🤖 Hey there! I am using Pywa.
+- [david-lev/pywa](https://github.com/david-lev/pywa) - Fully-typed Python framework for the WhatsApp Cloud API: messaging, webhooks, templates, Flows, calls and groups. Sync and async.
 - [rany2/edge-tts](https://github.com/rany2/edge-tts) - Python library and CLI for Microsoft Edge's online text-to-speech: neural voices, MP3 output, SRT subtitles. No Edge or API key needed.
 - [hynek/environ-config](https://github.com/hynek/environ-config) - Python Application Configuration With Environment Variables
 - [hynek/structlog](https://github.com/hynek/structlog) - Simple, powerful, and fast logging for Python.
@@ -1019,7 +1023,7 @@
 - [metachris/logzero](https://github.com/metachris/logzero) - Robust and effective logging for Python 2 and 3.
 - [saizk/auto-selenium](https://github.com/saizk/auto-selenium) - Automatic download of Selenium Web Drivers for all browsers
 - [kotttee/pyrogram_patch](https://github.com/kotttee/pyrogram_patch) - pyrogram_patch is a Python library this is a library that adds middlewares and fsm to pyrogram.
-- [alirezatheh/medicure](https://github.com/alirezatheh/medicure) - A cosmetic treatment for your media files: movies, tv shows  and also their subtitles.
+- [alirezatheh/medicure](https://github.com/alirezatheh/medicure) - Media and subtitle organizer CLI for movies and TV shows.
 - [baxtree/subaligner](https://github.com/baxtree/subaligner) - Automatically synchronize and translate subtitles, or create new ones by transcribing, using pre-trained DNNs, Forced Alignments and Transformers. https://subaligner.readthedocs.io/
 - [xditya/GetRestrictedMessages](https://github.com/xditya/GetRestrictedMessages) - Copy messages from telegram chats with forward restrictions enabled.
 - [am-mohammadi/NameGenderFA](https://github.com/am-mohammadi/NameGenderFA) - Detecting gender of Persian names with auto cleaning the input
@@ -1102,7 +1106,7 @@
 - [RyoniCho/subtitle_maker](https://github.com/RyoniCho/subtitle_maker) - make subtitle via OpenAI API
 - [acheong08/Bard](https://github.com/acheong08/Bard) - Python SDK/API for reverse engineered Google Bard
 - [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) - Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup.
-- [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate) - A Screen Translator/OCR Translator made by using Python and Tesseract, the user interface are made using Tkinter. All code written in python.
+- [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate) - A cross-platform Screen Translator & OCR app written in Python with PyQt6 Fluent UI, supporting Tesseract, PaddleOCR, EasyOCR, Unlimited OCR, and Vision LLMs alongside online, offline, and AI translat
 - [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate) - A realtime speech transcription and translation application using Whisper OpenAI and free translation API. Interface made using Tkinter. Code written fully in Python.
 - [josch/img2pdf](https://github.com/josch/img2pdf) - mirror of https://gitlab.mister-muffin.de/josch/img2pdf for Travis and appveyor CI
 - [pikepdf/pikepdf](https://github.com/pikepdf/pikepdf) - A Python library for reading and writing PDF, powered by QPDF
@@ -1745,7 +1749,7 @@
 - [rezkam/persian](https://github.com/rezkam/persian) - A fast Python toolkit for Persian (Farsi) text normalization, number/character conversion, and localization utilities.
 - [amir-saniyan/HodaDatasetReader](https://github.com/amir-saniyan/HodaDatasetReader) - Python code for reading Hoda farsi digit dataset.
 - [ICTRC/Parsivar](https://github.com/ICTRC/Parsivar) - A Language Processing Toolkit for Persian
-- [alirezatheh/perke](https://github.com/alirezatheh/perke) - A keyphrase extractor for Persian
+- [alirezatheh/perke](https://github.com/alirezatheh/perke) - Persian unsupervised graph-based keyphrase extraction with Clean Architecture, CQRS, CLI, and native Persian RTL visualization tools
 - [afshinrudgar/Finglish2FarsiTelegramBot](https://github.com/afshinrudgar/Finglish2FarsiTelegramBot) - This is a Finglish to Farsi telegram bot
 - [roshan-research/moratab](https://github.com/roshan-research/moratab) - Persian markdown editor.
 - [roshan-research/hazm](https://github.com/roshan-research/hazm) - Persian NLP Toolkit
@@ -2809,7 +2813,7 @@
 - [sunerpy/voltip](https://github.com/sunerpy/voltip) - Push-to-talk voice typing for Windows, macOS, Linux and Android. On-device or cloud speech recognition, AI polish with presets, a dictionary, rules and scenes, long recordings with subtitles; the phon
 - [obs-rust/obs-studio](https://github.com/obs-rust/obs-studio) - OBS-STUDIO-RUST is an independent fork of obsproject/obs-studio rewrite in rust with all the problems fixed.
 - [Open-Less/openless](https://github.com/Open-Less/openless) - Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)
-- [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative.
+- [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping
 - [zackees/running-process](https://github.com/zackees/running-process) - A python subprocess replacement written in rust - track zombie processes, launch PTY and more
@@ -2833,6 +2837,10 @@
 ## SCSS 
 
 - [ali-rajabpour/persian-google-calendar](https://github.com/ali-rajabpour/persian-google-calendar) - A web application that allows users to view and manage their Google Calendar events using a Persian/Jalali calendar interface
+
+## SWIG 
+
+- [Soebb/deepspeech](https://github.com/Soebb/deepspeech) - A community-maintained fork of Mozilla DeepSpeech, focused on making the original DeepSpeech 0.9.3 Python package installable on modern CPython versions.
 
 ## Shell 
 
