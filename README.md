@@ -407,6 +407,7 @@
 
 ## Kotlin 
 
+- [R-Dilipkumar/offline-android-harness](https://github.com/R-Dilipkumar/offline-android-harness) - Rodeai — an offline AI agent harness for Android that writes its own tools. Ask for anything: it works out the steps, runs them on your phone, and saves what worked as a new tool. Gemma 4 on-device vi
 - [kyra-labs/pingogram-android](https://github.com/kyra-labs/pingogram-android) - Pingogram: a fast, private client for your Telegram account in Material 3 Expressive design. Kotlin, Jetpack Compose and TDLib. No ads, no analytics. Unofficial, not affiliated with Telegram. GPL-3.0.
 - [Sir-MmD/dataproxy](https://github.com/Sir-MmD/dataproxy) - Turn your Android phone into a SOCKS5 proxy whose traffic always goes out over mobile data
 - [Ahmed-Abousaif/Omnidroid](https://github.com/Ahmed-Abousaif/Omnidroid) - All in one emulator on Android!
@@ -514,7 +515,7 @@
 - [karim23657/ParsiGoo](https://github.com/karim23657/ParsiGoo) - ParsiGoo is a Persian multispeaker dataset for text-to-speech purposes. It includes recordings from different speakers and is designed to be used for training and evaluating text-to-speech models.
 - [mmasoudih/javascript.info](https://github.com/mmasoudih/javascript.info) - آموزش جاوا اسکریپت به صورت فارسی از مقدماتی تا پیشرفته
 - [persiandataset/PersianSpeech](https://github.com/persiandataset/PersianSpeech) - Persian ASR dataset
-- [mvdctop/Movie_Data_Capture](https://github.com/mvdctop/Movie_Data_Capture) - AI movie metadata crawler
+- [mvdctop/Movie_Data_Capture](https://github.com/mvdctop/Movie_Data_Capture) - Movie & TV metadata scraper: fix messy filenames, pull TMDB data, and write NFO + artwork beside your videos for Plex, Emby, Jellyfin and Kodi. Windows/macOS app, Docker for NAS. Keeps originals in pl
 - [humanloop/awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) - Curated list of awesome tools, demos, docs for ChatGPT and GPT-3
 - [MEgooneh/awesome-Iran-datasets](https://github.com/MEgooneh/awesome-Iran-datasets) - Iranian/Persian Datasets. دیتاست‌های فارسی و ایرانی
 - [yazdan/career-path](https://github.com/yazdan/career-path) - اینجا سعی دارد با کمک دیگران به شما کمک کند که چگونه مسیر شغلی خود را انتخاب کنید
@@ -615,6 +616,8 @@
 
 ## Python 
 
+- [cher-nov/cryptg](https://github.com/cher-nov/cryptg) - Official Telethon extension to provide much faster cryptography for Telegram API requests.
+- [Kourva/AwesomeChatGPTBot](https://github.com/Kourva/AwesomeChatGPTBot) - Async pyTelegramBotAPI bot with a modular multi-provider layer, streaming, Cloudflare worker proxy, sessions, inline mode. Free, no API key.
 - [littlebearapps/untether](https://github.com/littlebearapps/untether) - Run your coding agents from Telegram. A bridge for Claude Code, Codex, OpenCode, Pi and Antigravity CLI: send tasks by text or voice, watch them work and approve changes from your phone.
 - [HanuTyagi/TeleCopy](https://github.com/HanuTyagi/TeleCopy) - TeleCopy - Telegram Message Cloner & Auto-Forwarding
 - [prono69/goon-bot](https://github.com/prono69/goon-bot) - Will update later
@@ -633,7 +636,7 @@
 - [Soebb/insta2tg-bulk-uploader](https://github.com/Soebb/insta2tg-bulk-uploader) - Telegram download & upload bot for public Instagram posts. It reads post URLs from links.txt and sends each post's photos/videos to a Telegram channel.
 - [mallahyari/nemotron-asr-streaming-farsi](https://github.com/mallahyari/nemotron-asr-streaming-farsi) - Streaming Persian (Farsi) speech recognition: fine-tuning NVIDIA Nemotron 3.5 ASR streaming. Data prep, training, evaluation, inference.
 - [MahtaFetrat/Nevise](https://github.com/MahtaFetrat/Nevise) - Bert-Based persian spell-checker
-- [Milomilo777/whisper-transcriber-suite](https://github.com/Milomilo777/whisper-transcriber-suite) - Free, open-source Whisper GUI for Windows, macOS and Linux. Transcribe audio and video offline and make batch subtitles: SRT, VTT, DOCX, PDF and more, with speaker labels and YouTube downloads. No clo
+- [Milomilo777/whisper-transcriber-suite](https://github.com/Milomilo777/whisper-transcriber-suite) - Free offline Whisper GUI and speech-to-text desktop app for Windows, macOS and Linux. Local transcription of audio and video with faster-whisper, whisper.cpp or NVIDIA Parakeet: batch subtitle generat
 - [ACAne0320/OpenBBQ](https://github.com/ACAne0320/OpenBBQ) - Open-source, agent-friendly CLI for video transcription, subtitle translation, bilingual subtitles, review, export, and hard-subtitle burning.
 - [kanilabs/zimankit](https://github.com/kanilabs/zimankit) - Kurdish language toolkit for Sorani and Kurmanji: normalisation, IPA, transliteration, morphology, verb paradigms, ergativity, sentence structure, language ID and wordlists. Try it in your browser.
 - [kihanb/ip-matcher](https://github.com/kihanb/ip-matcher) - 
@@ -2802,7 +2805,7 @@
 - [Xnick417x/hatchzip-android](https://github.com/Xnick417x/hatchzip-android) - Hatch - Unofficial HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
 - [teng-lin/rookie-cookies](https://github.com/teng-lin/rookie-cookies) - Cross-platform browser cookie extraction and decryption for Chrome, Edge, Brave, Chromium, Firefox, and Safari. Extract cookies from browser profiles and decrypt browser cookies into cookie jars using
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - A curated list of Rust code and resources.
 - [erfnemati/mirza](https://github.com/erfnemati/mirza) - Open-source voice typing and speech-to-text for any app on Windows, macOS, Linux, and Android. Bring your own Soniox, OpenAI, or ElevenLabs API key.
@@ -2899,6 +2902,7 @@
 
 ## Swift 
 
+- [saeid-h/ketab-ocr-apps](https://github.com/saeid-h/ketab-ocr-apps) - Persian OCR apps for Android, Windows, desktop Python, macOS and iOS, built on the Ketab OCR models — offline, on-device
 - [VocaHQ/vocaphone](https://github.com/VocaHQ/vocaphone) - On-device voice dictation for iPhone and Android. Optional self-hosted VocaGateway. Android 13+ beta, iOS 17+ source build.
 
 ## TSQL 
