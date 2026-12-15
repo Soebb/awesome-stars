@@ -200,6 +200,7 @@
 
 ## HTML 
 
+- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Rust library for running small Zipformer models, trained for speech recognition on device.
 - [Incognito-Coder/TX-ThemeHub](https://github.com/Incognito-Coder/TX-ThemeHub) - TX-UI Panel Subscription Page Templates Designed By TX Community.
 - [mohsen-niksirat/tgexplorer](https://github.com/mohsen-niksirat/tgexplorer) - A web app to explore public Telegram channels
 - [bennyscripts/flask-file-hosting](https://github.com/bennyscripts/flask-file-hosting) - File host created in flask for one person. Great for an easy way to move files in your network.
@@ -405,8 +406,10 @@
 
 ## Kotlin 
 
+- [prof18/RSS-Parser](https://github.com/prof18/RSS-Parser) - Kotlin Multiplatform library for parsing RSS, Atom, and RDF feeds on Android, iOS, macOS, tvOS, watchOS, JVM, JS, and Wasm.
+- [aallam/openai-kotlin](https://github.com/aallam/openai-kotlin) - OpenAI API client for Kotlin with multiplatform and coroutines capabilities.
 - [tirthsaraiya29/Inferra](https://github.com/tirthsaraiya29/Inferra) - Huggingface wrapper and model selector
-- [R-Dilipkumar/offline-android-harness](https://github.com/R-Dilipkumar/offline-android-harness) - Rodeai — a local, privacy-first AI agent harness for Android that writes its own tools. Ask for anything: it works out the steps, runs them on your phone, and saves what worked as a new tool. Gemma 4 
+- [R-Dilipkumar/rodeai](https://github.com/R-Dilipkumar/rodeai) - Ask your phone for something it can't do yet, and it builds the tool itself. An Android harness with a local LLM as the brain: it combines small actions, tries them, and saves what worked as a new too
 - [kyra-labs/pingogram-android](https://github.com/kyra-labs/pingogram-android) - Pingogram: a fast, private client for your Telegram account in Material 3 Expressive design. Kotlin, Jetpack Compose and TDLib. No ads, no analytics. Unofficial, not affiliated with Telegram. GPL-3.0.
 - [Sir-MmD/dataproxy](https://github.com/Sir-MmD/dataproxy) - Turn your Android phone into a SOCKS5 proxy whose traffic always goes out over mobile data
 - [Ahmed-Abousaif/Omnidroid](https://github.com/Ahmed-Abousaif/Omnidroid) - All in one emulator on Android!
@@ -615,6 +618,7 @@
 
 ## Python 
 
+- [NightMachinery/codexsub](https://github.com/NightMachinery/codexsub) - Use GPT models through a ChatGPT subscription (Codex backend), from Python or Go
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 - [cher-nov/cryptg](https://github.com/cher-nov/cryptg) - Official Telethon extension to provide much faster cryptography for Telegram API requests.
 - [Kourva/AwesomeChatGPTBot](https://github.com/Kourva/AwesomeChatGPTBot) - Async pyTelegramBotAPI bot with a modular multi-provider layer, streaming, Cloudflare worker proxy, sessions, inline mode. Free, no API key.
@@ -2800,7 +2804,6 @@
 ## Rust 
 
 - [EFForg/apkeep](https://github.com/EFForg/apkeep) - A command-line tool for downloading APK files from various sources
-- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Rust library for running small Zipformer models, trained for speech recognition on device.
 - [sp-yduck/overlaysubs](https://github.com/sp-yduck/overlaysubs) - A desktop app that transcribes and translates any audio playing on your PC in real time and shows the result as an overlay of subtitles.
 - [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference & training for ONNX models in Rust
 - [Xnick417x/hatchzip-android](https://github.com/Xnick417x/hatchzip-android) - Hatch - Unofficial HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
@@ -2917,6 +2920,7 @@
 
 ## TypeScript 
 
+- [Kaos599/Maglev](https://github.com/Kaos599/Maglev) - Download anything on Android: a free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subti
 - [XDcobra/react-native-sherpa-onnx](https://github.com/XDcobra/react-native-sherpa-onnx) - React Native TurboModule for Sherpa-ONNX offline on-device Speech Processing (STT/TTS/Diarization/VAD) completely offline on the device. Support for Android & iOS
 - [rockbenben/subtitle-translator](https://github.com/rockbenben/subtitle-translator) - Translate a whole season of subtitles in one pass — .srt/.ass/.vtt/.lrc, 130+ languages, 28 LLM providers, timing untouched ｜ 整季字幕一次译完，时轴不动，支持 130+ 语言
 - [rojvv/rast-obsidian](https://github.com/rojvv/rast-obsidian) - 
