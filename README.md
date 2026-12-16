@@ -430,7 +430,7 @@
 - [fhes-tus/Vern-TTS](https://github.com/fhes-tus/Vern-TTS) - An offline zero subscription, zero ads free TTS app for android and desktop
 - [Lanzkila/KirinDL](https://github.com/Lanzkila/KirinDL) - KirinDL - based on SealPlus. but with GalleryDL
 - [Lanzkila/KirinYT](https://github.com/Lanzkila/KirinYT) - Full-featured audio/video downloader for Android using yt-dlp
-- [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ A modern, clean-interface Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1,500+ other sites in their original quality and formats.
+- [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ A modern, clean-interface, feature-rich Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1,500+ other sites in their original quality and formats
 - [sosauce/Chocola](https://github.com/sosauce/Chocola) - 🍫 Chocola is a cute and powerful offline music player for Android!
 - [zt-Fang/EyeOpener-Translator](https://github.com/zt-Fang/EyeOpener-Translator) - Real-time speech translation for Android: a floating subtitle layer over any app. 41 languages, on-device ASR (sherpa-onnx / Vosk), offline / cloud / LLM translation.
 - [R-Dilipkumar/LiveSub-Offline-Translator](https://github.com/R-Dilipkumar/LiveSub-Offline-Translator) - LiveSub — local, privacy-first live subtitles and translation for any app on Android. On-device speech recognition (Sherpa-ONNX) and translation (ML Kit) in a floating overlay. Runs offline with zero 
@@ -2374,7 +2374,6 @@
 - [EvamariaTG/EvaMaria](https://github.com/EvamariaTG/EvaMaria) - 
 - [yashoswalyo/MERGE-BOT](https://github.com/yashoswalyo/MERGE-BOT) - A telegram video, audio, subtitle merge bot by @yashoswalyo | Supports 4GB
 - [m4mallu/mediaBuddy](https://github.com/m4mallu/mediaBuddy) - An inline real-time media searching robot without any database.
-- [Clinton-Abraham/STRING-GEN](https://github.com/Clinton-Abraham/STRING-GEN) - 
 - [fayasnoushad/Movie-Info-Bot](https://github.com/fayasnoushad/Movie-Info-Bot) - An advanced telegram movie information finder bot
 - [fayasnoushad/translator-bot-v3](https://github.com/fayasnoushad/translator-bot-v3) - An advanced telegram language translator bot
 - [Shiv-x/VCPvtBot](https://github.com/Shiv-x/VCPvtBot) - Telegram Group Music Bot Groups Music allows you to play music in your groups.
