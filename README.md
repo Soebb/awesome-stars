@@ -38,7 +38,6 @@
 - [SWIG](#swig)
 - [Shell](#shell)
 - [Smalltalk](#smalltalk)
-- [Svelte](#svelte)
 - [Swift](#swift)
 - [TSQL](#tsql)
 - [Tcl](#tcl)
@@ -282,6 +281,7 @@
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 - [mrjavadseydi/telegram-webproxy-worker](https://github.com/mrjavadseydi/telegram-webproxy-worker) - Serverless Telegram WEB proxy on Cloudflare Workers: one-click deploy, no VPS, no MTProxy
 - [HeyPuter/everything](https://github.com/HeyPuter/everything) - We're rebuilding and open-sourcing the world’s software from scratch.
+- [viperadnan-git/chathop](https://github.com/viperadnan-git/chathop) - Forwards messages from one chat to others. Each destination gets its own filters and caption rules. Runs on Telegram Serverless — no host, no database.
 - [tangyoha/telegram_media_downloader](https://github.com/tangyoha/telegram_media_downloader) - 基于Dineshkarthik的项目， 电报视频下载，电报资源下载，跨平台，支持web查看下载进度 ，支持bot下发指令下载，支持下载已经加入的私有群但是限制下载的资源， telegram media download,Download media files from a telegram conversation/chat/channel up to 2GiB per file
 - [moghadam-pro/media-relay-bot](https://github.com/moghadam-pro/media-relay-bot) - A private-first Telegram media relay that turns supported social-media post URLs into temporary direct-download links.
 - [Hamed-Gharghi/Cloudflare-Telegram-bot-builder](https://github.com/Hamed-Gharghi/Cloudflare-Telegram-bot-builder) - HG-TeleFlare: Build Telegram bots without code. Zero-config, self-bootstrapping Cloudflare Workers with D1, KV, and visual rule builder. Deploy in 60s. ⚡
@@ -2805,7 +2805,7 @@
 - [EFForg/apkeep](https://github.com/EFForg/apkeep) - A command-line tool for downloading APK files from various sources
 - [sp-yduck/overlaysubs](https://github.com/sp-yduck/overlaysubs) - A desktop app that transcribes and translates any audio playing on your PC in real time and shows the result as an overlay of subtitles.
 - [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference & training for ONNX models in Rust
-- [Xnick417x/hatchzip-android](https://github.com/Xnick417x/hatchzip-android) - Hatch - Unofficial HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
+- [Xnick417x/Hatch](https://github.com/Xnick417x/Hatch) - Hatch - Unofficial HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
@@ -2899,10 +2899,6 @@
 ## Smalltalk 
 
 - [ArdeshirV/SpringAvestanEditor](https://github.com/ArdeshirV/SpringAvestanEditor) - Avestan language text editor
-
-## Svelte 
-
-- [viperadnan-git/chathop](https://github.com/viperadnan-git/chathop) - Forwards messages from one chat to others. Each destination gets its own filters and caption rules. Runs on Telegram Serverless — no host, no database.
 
 ## Swift 
 
