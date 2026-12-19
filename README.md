@@ -2803,8 +2803,8 @@
 
 - [EFForg/apkeep](https://github.com/EFForg/apkeep) - A command-line tool for downloading APK files from various sources
 - [sp-yduck/overlaysubs](https://github.com/sp-yduck/overlaysubs) - A desktop app that transcribes and translates any audio playing on your PC in real time and shows the result as an overlay of subtitles.
-- [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference & training for ONNX models in Rust
-- [Xnick417x/Hatch](https://github.com/Xnick417x/Hatch) - Hatch - Unofficial HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
+- [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference for ONNX models in Rust
+- [Xnick417x/Hatch](https://github.com/Xnick417x/Hatch) - Hatch - HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
@@ -2850,6 +2850,7 @@
 
 ## Shell 
 
+- [Kurdeus/lean-code-debug-skill](https://github.com/Kurdeus/lean-code-debug-skill) - A Claude skill that finds bugs with grep and import tracing instead of reading your whole codebase. Saves tokens on zipped projects and GitHub repos.
 - [FOSS-Egypt/WebGetter](https://github.com/FOSS-Egypt/WebGetter) - An open-source project which allows you to get any website source code in a few minutes
 - [EchterAlsFake/PySide6-to-Android](https://github.com/EchterAlsFake/PySide6-to-Android) - a guide on how to compile a PySide6 (Qt for Python) application for Android devices.
 - [jqssun/android-titanium-browser](https://github.com/jqssun/android-titanium-browser) - Secure open-source Android browser with support for extensions
