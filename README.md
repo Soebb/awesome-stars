@@ -200,7 +200,8 @@
 
 ## HTML 
 
-- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Rust library for running small Zipformer models, trained for speech recognition on device.
+- [braedonsaunders/codeflow](https://github.com/braedonsaunders/codeflow) - Paste any GitHub URL → interactive architecture map. See how files connect, find what breaks if you change something. No install, no accounts — runs entirely in your browser.
+- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every 
 - [Incognito-Coder/TX-ThemeHub](https://github.com/Incognito-Coder/TX-ThemeHub) - TX-UI Panel Subscription Page Templates Designed By TX Community.
 - [mohsen-niksirat/tgexplorer](https://github.com/mohsen-niksirat/tgexplorer) - A web app to explore public Telegram channels
 - [bennyscripts/flask-file-hosting](https://github.com/bennyscripts/flask-file-hosting) - File host created in flask for one person. Great for an easy way to move files in your network.
@@ -405,6 +406,8 @@
 
 ## Kotlin 
 
+- [okeydw/SoundCloud-Android](https://github.com/okeydw/SoundCloud-Android) - 🎵 Лучший неофициальный SoundCloud мультиплатформенный клиент  | БЕЗ РЕКЛАМЫ | БЕЗ КАПЧИ | БЕЗ ЦЕНЗУРЫ | ДОСТУПНО В РОССИИ
+- [marodriguezd/EverTranslator](https://github.com/marodriguezd/EverTranslator) - Translate text anytime and everywhere, even you are gaming!
 - [prof18/RSS-Parser](https://github.com/prof18/RSS-Parser) - Kotlin Multiplatform library for parsing RSS, Atom, and RDF feeds on Android, iOS, macOS, tvOS, watchOS, JVM, JS, and Wasm.
 - [aallam/openai-kotlin](https://github.com/aallam/openai-kotlin) - OpenAI API client for Kotlin with multiplatform and coroutines capabilities.
 - [tirthsaraiya29/Inferra](https://github.com/tirthsaraiya29/Inferra) - Huggingface wrapper and model selector
@@ -618,6 +621,9 @@
 
 ## Python 
 
+- [M4p4/EromeDownloader](https://github.com/M4p4/EromeDownloader) - The EromeDownloader script is a compact yet powerful tool written in Python, designed to download albums from erome.com, including videos, images, and gifs.
+- [esauvisky/emingle](https://github.com/esauvisky/emingle) - Turn any long webpage/document into one infinite vertical screenshot
+- [marodriguezd/VideoSuite-TUI](https://github.com/marodriguezd/VideoSuite-TUI) - Local-first video suite for the terminal and desktop (Textual + CustomTkinter) powered by FFmpeg: clip, split, merge, and batch compress/convert.
 - [NightMachinery/codexsub](https://github.com/NightMachinery/codexsub) - Use GPT models through a ChatGPT subscription (Codex backend), from Python or Go
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 - [cher-nov/cryptg](https://github.com/cher-nov/cryptg) - Official Telethon extension to provide much faster cryptography for Telegram API requests.
@@ -2801,6 +2807,7 @@
 
 ## Rust 
 
+- [zxcloli666/SoundCloud-Desktop](https://github.com/zxcloli666/SoundCloud-Desktop) - 🎵 Лучший неофициальный SoundCloud клиент для Windows, Linux и macOS | БЕЗ РЕКЛАМЫ | БЕЗ КАПЧИ | БЕЗ ЦЕНЗУРЫ | ДОСТУПНО В РОССИИ
 - [EFForg/apkeep](https://github.com/EFForg/apkeep) - A command-line tool for downloading APK files from various sources
 - [sp-yduck/overlaysubs](https://github.com/sp-yduck/overlaysubs) - A desktop app that transcribes and translates any audio playing on your PC in real time and shows the result as an overlay of subtitles.
 - [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference for ONNX models in Rust
