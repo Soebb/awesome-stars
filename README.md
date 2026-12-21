@@ -406,6 +406,7 @@
 
 ## Kotlin 
 
+- [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) - Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
 - [okeydw/SoundCloud-Android](https://github.com/okeydw/SoundCloud-Android) - 🎵 Лучший неофициальный SoundCloud мультиплатформенный клиент  | БЕЗ РЕКЛАМЫ | БЕЗ КАПЧИ | БЕЗ ЦЕНЗУРЫ | ДОСТУПНО В РОССИИ
 - [marodriguezd/EverTranslator](https://github.com/marodriguezd/EverTranslator) - Translate text anytime and everywhere, even you are gaming!
 - [prof18/RSS-Parser](https://github.com/prof18/RSS-Parser) - Kotlin Multiplatform library for parsing RSS, Atom, and RDF feeds on Android, iOS, macOS, tvOS, watchOS, JVM, JS, and Wasm.
@@ -432,7 +433,7 @@
 - [fhes-tus/Vern-TTS](https://github.com/fhes-tus/Vern-TTS) - An offline zero subscription, zero ads free TTS app for android and desktop
 - [Lanzkila/KirinDL](https://github.com/Lanzkila/KirinDL) - KirinDL - based on SealPlus. but with GalleryDL
 - [Lanzkila/KirinYT](https://github.com/Lanzkila/KirinYT) - Full-featured audio/video downloader for Android using yt-dlp
-- [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ A modern interface, feature-rich Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1,500+ other sites in their original quality and formats.
+- [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ A modern interface, versatile Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1700+ other sites in their original quality and formats.
 - [sosauce/Chocola](https://github.com/sosauce/Chocola) - 🍫 Chocola is a cute and powerful offline music player for Android!
 - [zt-Fang/EyeOpener-Translator](https://github.com/zt-Fang/EyeOpener-Translator) - Real-time speech translation for Android: a floating subtitle layer over any app. 41 languages, on-device ASR (sherpa-onnx / Vosk), offline / cloud / LLM translation.
 - [R-Dilipkumar/LiveSub-Offline-Translator](https://github.com/R-Dilipkumar/LiveSub-Offline-Translator) - LiveSub — local, privacy-first live subtitles and translation for any app on Android. On-device speech recognition (Sherpa-ONNX) and translation (ML Kit) in a floating overlay. Runs offline with zero 
@@ -621,6 +622,7 @@
 
 ## Python 
 
+- [antonio-orionus/awesome-video-downloaders](https://github.com/antonio-orionus/awesome-video-downloaders) - A curated list of user-facing apps for downloading video and audio from YouTube and other sites.
 - [M4p4/EromeDownloader](https://github.com/M4p4/EromeDownloader) - The EromeDownloader script is a compact yet powerful tool written in Python, designed to download albums from erome.com, including videos, images, and gifs.
 - [esauvisky/emingle](https://github.com/esauvisky/emingle) - Turn any long webpage/document into one infinite vertical screenshot
 - [marodriguezd/VideoSuite-TUI](https://github.com/marodriguezd/VideoSuite-TUI) - Local-first video suite for the terminal and desktop (Textual + CustomTkinter) powered by FFmpeg: clip, split, merge, and batch compress/convert.
@@ -639,7 +641,6 @@
 - [Villoh/goopdl](https://github.com/Villoh/goopdl) - Download APKs from Google Play Store with anonymous authentication
 - [ai-babai/codex-stt-bridge](https://github.com/ai-babai/codex-stt-bridge) - Speech-to-text CLI bridge for AI agents using an existing Codex/ChatGPT login — Hermes, OpenClaw, and more.
 - [oop7/YTSage](https://github.com/oop7/YTSage) - Modern desktop YouTube downloader with a clean interface. Choose from available video formats, download playlists, extract audio, fetch subtitles, and use SponsorBlock. Also supports other yt-dlp-comp
-- [jessielw/FrameForge](https://github.com/jessielw/FrameForge) - A CLI that utilizes VapourSynth to generator frame accurate comparison images
 - [pytdbot/client](https://github.com/pytdbot/client) - Easy-to-use asynchronous TDLib wrapper for Python.
 - [zackees/template-python-rust-cmd](https://github.com/zackees/template-python-rust-cmd) - Python bindings to a rust binary / libary
 - [amirmahdialmasi/text-to-speak](https://github.com/amirmahdialmasi/text-to-speak) - This program receives and processes text, and delivers an MP3 file.
@@ -690,7 +691,6 @@
 - [gazzylabs/all-media-downloader](https://github.com/gazzylabs/all-media-downloader) - Guided multi-platform Telegram media downloader by Gazzy Labs — video, audio, images, subtitles from 1000+ sites
 - [soymadip/quikrun](https://github.com/soymadip/quikrun) - Run Your code without hassle
 - [mehdihoore/linguascribe-bot](https://github.com/mehdihoore/linguascribe-bot) - Telegram bot for Persian audio/video transcription, translation, SRT subtitles, and exam-prep summarization using Gemini.
-- [thevahidal/jake](https://github.com/thevahidal/jake) - 🚀 Effortlessly create and deploy your own one-link website on GitHub. A free Linktree alternative.
 - [popovantondev/TelegramMediaSender](https://github.com/popovantondev/TelegramMediaSender) - Send numbered bundles of video, audio and subtitles to Telegram in your chosen order · macOS · RU / DE / EN
 - [ehcaning/divar-telegram-bot](https://github.com/ehcaning/divar-telegram-bot) - این ربات تلگرام هر موقعی که توی تاپیک مورد نظرتون آگهی جدیدی بیاد، بهتون توی تلگرام اطلاع میده
 - [anthony591561-bit/Mux-Sub](https://github.com/anthony591561-bit/Mux-Sub) - Automate the muxing of subtitles, fonts, chapters, and metadata into video files using FFmpeg.
@@ -2177,7 +2177,6 @@
 - [ijustbsd/instagram-saver-bot](https://github.com/ijustbsd/instagram-saver-bot) - This telegram bot can save photos, videos and post descriptions from Instagram.
 - [DIGITALCRIMINAL/ArchivedUltimaScraper](https://github.com/DIGITALCRIMINAL/ArchivedUltimaScraper) - Scrape content from OnlyFans and Fansly
 - [ImJanindu/47MusicPlayerBot](https://github.com/ImJanindu/47MusicPlayerBot) - A Telegram Music Bot written in Python with Pyrogram and Py-Tgcalls.
-- [m4mallu/tube](https://github.com/m4mallu/tube) - https://github.com/m4mallu/inline-tube-mate
 - [IonTheOne/telegram_autoreger](https://github.com/IonTheOne/telegram_autoreger) - Automation registration for Telegram
 - [PR0FESS0R-99/DonLee-Robot-V2](https://github.com/PR0FESS0R-99/DonLee-Robot-V2) - 
 - [abhint/Utube-dlAPI](https://github.com/abhint/Utube-dlAPI) - This is a youtube-dl link extractor API.
@@ -2807,11 +2806,13 @@
 
 ## Rust 
 
+- [nabeghe/long-screenshot-desktop](https://github.com/nabeghe/long-screenshot-desktop) - Fast, lightweight Rust desktop utility for real-time scrolling screen capture and seamless vertical image stitching
 - [zxcloli666/SoundCloud-Desktop](https://github.com/zxcloli666/SoundCloud-Desktop) - 🎵 Лучший неофициальный SoundCloud клиент для Windows, Linux и macOS | БЕЗ РЕКЛАМЫ | БЕЗ КАПЧИ | БЕЗ ЦЕНЗУРЫ | ДОСТУПНО В РОССИИ
 - [EFForg/apkeep](https://github.com/EFForg/apkeep) - A command-line tool for downloading APK files from various sources
 - [sp-yduck/overlaysubs](https://github.com/sp-yduck/overlaysubs) - A desktop app that transcribes and translates any audio playing on your PC in real time and shows the result as an overlay of subtitles.
 - [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference for ONNX models in Rust
 - [Xnick417x/Hatch](https://github.com/Xnick417x/Hatch) - Hatch - HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
+- [jessielw/FrameForge](https://github.com/jessielw/FrameForge) - A CLI that utilizes VapourSynth to generator frame accurate comparison images
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
@@ -2824,6 +2825,7 @@
 - [xevrion/hatchzip](https://github.com/xevrion/hatchzip) - HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop
 - [sunerpy/voltip](https://github.com/sunerpy/voltip) - Push-to-talk voice typing for Windows, macOS, Linux and Android. On-device or cloud speech recognition, AI polish with presets, a dictionary, rules and scenes, long recordings with subtitles; the phon
 - [obs-rust/obs-studio](https://github.com/obs-rust/obs-studio) - OBS-STUDIO-RUST is an independent fork of obsproject/obs-studio rewrite in rust with all the problems fixed.
+- [thevahidal/jake](https://github.com/thevahidal/jake) - 🚀 Effortlessly create and deploy your own one-link website on GitHub. A free Linktree alternative.
 - [Open-Less/openless](https://github.com/Open-Less/openless) - Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)
 - [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
