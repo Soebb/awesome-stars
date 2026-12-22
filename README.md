@@ -69,6 +69,7 @@
 
 ## C# # 
 
+- [aryandas079/Haze_Media_Downloader](https://github.com/aryandas079/Haze_Media_Downloader) - Fast Windows app for downloading video, lossless audio and playlists from 1,750+ sites. C#, WinUI 3, yt-dlp, FFmpeg.
 - [arcusmaximus/YTSubConverter](https://github.com/arcusmaximus/YTSubConverter) - A tool for creating styled YouTube subtitles
 - [naravid19/N_m3u8DL_RE_GUI](https://github.com/naravid19/N_m3u8DL_RE_GUI) - Windows GUI for N_m3u8DL-RE — download HLS, DASH, and Smooth Streaming with batch mode, mux options, resume support, and a browser companion extension for one-click stream capture.
 - [popovantondev/GitHubSync](https://github.com/popovantondev/GitHubSync) - Upload files to GitHub and download project files or release attachments after your confirmation · Windows · RU / DE / EN
@@ -200,6 +201,7 @@
 
 ## HTML 
 
+- [saha-likhon/Nabbo](https://github.com/saha-likhon/Nabbo) - Nabbo v0.2.3 Beta — a simple, fast video and audio downloader for Android. Paste a link, pick quality, download.
 - [braedonsaunders/codeflow](https://github.com/braedonsaunders/codeflow) - Paste any GitHub URL → interactive architecture map. See how files connect, find what breaks if you change something. No install, no accounts — runs entirely in your browser.
 - [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every 
 - [Incognito-Coder/TX-ThemeHub](https://github.com/Incognito-Coder/TX-ThemeHub) - TX-UI Panel Subscription Page Templates Designed By TX Community.
@@ -406,6 +408,7 @@
 
 ## Kotlin 
 
+- [soubhagyajit/Android-Webcam-Project](https://github.com/soubhagyajit/Android-Webcam-Project) - Webcam Application and Client software to use any smartphone as webcam.
 - [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) - Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
 - [okeydw/SoundCloud-Android](https://github.com/okeydw/SoundCloud-Android) - 🎵 Лучший неофициальный SoundCloud мультиплатформенный клиент  | БЕЗ РЕКЛАМЫ | БЕЗ КАПЧИ | БЕЗ ЦЕНЗУРЫ | ДОСТУПНО В РОССИИ
 - [marodriguezd/EverTranslator](https://github.com/marodriguezd/EverTranslator) - Translate text anytime and everywhere, even you are gaming!
@@ -622,6 +625,11 @@
 
 ## Python 
 
+- [MrAnter/telegram-upload](https://github.com/MrAnter/telegram-upload) - Upload and download files from Telegram up to 4 GiB using your account
+- [MovinVinusandha/telegram-upload-next](https://github.com/MovinVinusandha/telegram-upload-next) - Upload and download files from Telegram up to 4 GiB using your account
+- [jotonedev/tgup](https://github.com/jotonedev/tgup) - Upload files to Telegram using your account.
+- [faridhafizh/image-shrinker](https://github.com/faridhafizh/image-shrinker) - A fast terminal UI (TUI) and CLI tool to compress, resize, and convert images (JPEG, WebP, PNG, AVIF) with fixed quality or target file size modes. Built with Python & Textual.
+- [faridhafizh/web-scraper](https://github.com/faridhafizh/web-scraper) - Interactive Python CLI for scraping images and videos from web pages, with optional image sharpening and compression and H.264 video re-encoding via ffmpeg.
 - [antonio-orionus/awesome-video-downloaders](https://github.com/antonio-orionus/awesome-video-downloaders) - A curated list of user-facing apps for downloading video and audio from YouTube and other sites.
 - [M4p4/EromeDownloader](https://github.com/M4p4/EromeDownloader) - The EromeDownloader script is a compact yet powerful tool written in Python, designed to download albums from erome.com, including videos, images, and gifs.
 - [esauvisky/emingle](https://github.com/esauvisky/emingle) - Turn any long webpage/document into one infinite vertical screenshot
@@ -1628,8 +1636,8 @@
 - [kverpoorten/TelegramChannelAggregator](https://github.com/kverpoorten/TelegramChannelAggregator) - Allows you to filter messages from several telegram chats and send only the messages you are interested in to another aggregation channel
 - [MarcoDiFrancesco/InternetArchiveUpdater](https://github.com/MarcoDiFrancesco/InternetArchiveUpdater) - Save web pages in Internet Archive on schedule using Heroku free tier
 - [karunakaran186/KAVI-voice-Assitant](https://github.com/karunakaran186/KAVI-voice-Assitant) - source code
-- [zaironjacobs/get-gecko-driver](https://github.com/zaironjacobs/get-gecko-driver) - A tool to download and install GeckoDriver.
-- [zaironjacobs/get-chrome-driver](https://github.com/zaironjacobs/get-chrome-driver) - A tool to download and install ChromeDriver.
+- [zaironjacobs/get-gecko-driver](https://github.com/zaironjacobs/get-gecko-driver) - A tool to download and install GeckoDriver
+- [zaironjacobs/get-chrome-driver](https://github.com/zaironjacobs/get-chrome-driver) - A tool to download and install ChromeDriver
 - [myNameArnav/randomImageMaker](https://github.com/myNameArnav/randomImageMaker) - It makes random images with random words
 - [ushoka/gif-compressor](https://github.com/ushoka/gif-compressor) - This is a little program to help compress your .mp4 or gif into a smaller .gif which has a size smallar than 1 MB.
 - [IDN-C-X/IDN-GDrive-Bot](https://github.com/IDN-C-X/IDN-GDrive-Bot) - A Telegram bot to upload files from Telegram or Direct links to Google Drive.
@@ -2222,6 +2230,7 @@
 - [AlbertEinsteinTG/Adv-Auto-Filter-Bot-V2](https://github.com/AlbertEinsteinTG/Adv-Auto-Filter-Bot-V2) - 
 - [partiallywritten/Yui](https://github.com/partiallywritten/Yui) - Simple Telegram AI Chat bot made using OpenAI and Luna API
 - [watson-developer-cloud/python-sdk](https://github.com/watson-developer-cloud/python-sdk) - :snake: Client library to use the IBM Watson services in Python and available in pip as watson-developer-cloud
+- [rz-k/Duplicate-Finder](https://github.com/rz-k/Duplicate-Finder) - With this tool you can find duplicate words in lines of a text file and display the number of duplicates. And cleans them if needed.
 - [Zylern/TGVid-Comp](https://github.com/Zylern/TGVid-Comp) - Video Encoder Telegram Bot Based On FFMPEG Can Generate Sample Videos Too!
 - [subinps/InterHelperBot](https://github.com/subinps/InterHelperBot) - 
 - [SpEcHiDe/UploadGram](https://github.com/SpEcHiDe/UploadGram) - https://pypi.org/project/uploadgram/
@@ -2806,6 +2815,8 @@
 
 ## Rust 
 
+- [Koimsurai/Arke](https://github.com/Koimsurai/Arke) - A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
+- [sigoden/dufs](https://github.com/sigoden/dufs) - A file server that supports static serving, uploading, searching, accessing control, webdav...
 - [nabeghe/long-screenshot-desktop](https://github.com/nabeghe/long-screenshot-desktop) - Fast, lightweight Rust desktop utility for real-time scrolling screen capture and seamless vertical image stitching
 - [zxcloli666/SoundCloud-Desktop](https://github.com/zxcloli666/SoundCloud-Desktop) - 🎵 Лучший неофициальный SoundCloud клиент для Windows, Linux и macOS | БЕЗ РЕКЛАМЫ | БЕЗ КАПЧИ | БЕЗ ЦЕНЗУРЫ | ДОСТУПНО В РОССИИ
 - [EFForg/apkeep](https://github.com/EFForg/apkeep) - A command-line tool for downloading APK files from various sources
@@ -2829,6 +2840,7 @@
 - [Open-Less/openless](https://github.com/Open-Less/openless) - Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)
 - [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+- [bugbakery/transcribee](https://github.com/bugbakery/transcribee) - open source audio and video transcription software
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping
 - [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
 - [zackees/running-process](https://github.com/zackees/running-process) - A python subprocess replacement written in rust - track zombie processes, launch PTY and more
@@ -2947,7 +2959,6 @@
 - [salmanhossinpour/Ultradio](https://github.com/salmanhossinpour/Ultradio) - الترادیو یه رادیو انلاین موزیک کاملا رایگان برای عموم
 - [hamedtkd/saat-yar](https://github.com/hamedtkd/saat-yar) - Persian-first, RTL, local-first time tracking and worklog PWA for attendance, payroll, projects, invoices, reports, and offline work management.
 - [JorgeLNJunior/render-deploy](https://github.com/JorgeLNJunior/render-deploy) - A GitHub Action to deploy your application to Render.
-- [bugbakery/transcribee](https://github.com/bugbakery/transcribee) - open source audio and video transcription software
 - [shabane/kamaji](https://github.com/shabane/kamaji) - find [ss, vmess, vless, trojan] config from Telegram Channels and convert theme to a Subscription Link(Even Test)
 - [bepass-org/oblivion-desktop](https://github.com/bepass-org/oblivion-desktop) - Oblivion Desktop - Unofficial Warp Client for Windows/Mac/Linux
 - [sajjadmrx/btime-desktop](https://github.com/sajjadmrx/btime-desktop) - ویجت نمایش تاریخ و آب و هوا برای سیستم عامل های ویندوز،مک، لینوکس
