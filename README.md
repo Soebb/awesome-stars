@@ -201,7 +201,6 @@
 
 ## HTML 
 
-- [saha-likhon/Nabbo](https://github.com/saha-likhon/Nabbo) - Nabbo v0.2.3 Beta — a simple, fast video and audio downloader for Android. Paste a link, pick quality, download.
 - [braedonsaunders/codeflow](https://github.com/braedonsaunders/codeflow) - Paste any GitHub URL → interactive architecture map. See how files connect, find what breaks if you change something. No install, no accounts — runs entirely in your browser.
 - [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every 
 - [Incognito-Coder/TX-ThemeHub](https://github.com/Incognito-Coder/TX-ThemeHub) - TX-UI Panel Subscription Page Templates Designed By TX Community.
@@ -262,7 +261,6 @@
 - [zmxhot/InstantCaption](https://github.com/zmxhot/InstantCaption) - Free offline AI translator for Android: low-latency speech translation, live captions and floating subtitles powered by local LLMs. 免费离线 AI 同声传译 · 本地大模型 · 低延迟字幕。NPU integration in source; public APK u
 - [w-coding/Sqlite-Browser-for-android](https://github.com/w-coding/Sqlite-Browser-for-android) - 
 - [jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram) - Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.
-- [notune/android_transcribe_app](https://github.com/notune/android_transcribe_app) - Offline voice input keyboard & live subtitle tool for Android
 - [NextAlone/Nagram](https://github.com/NextAlone/Nagram) - The third-party Telegram android app.
 - [CodeBySonu95/VoxSherpa-TTS](https://github.com/CodeBySonu95/VoxSherpa-TTS) - 🎙️ VoxSherpa TTS   Offline Neural Text-to-Speech Engine for Android  ⚡ Sherpa-ONNX powered   🔊 Natural voice synthesis   📱 Fully offline processing   🚀 No cloud • No limits
 - [w-coding/hanban_borina](https://github.com/w-coding/hanban_borina) - فەرهەنگی کوردی فارسی هەنبانبۆرینە
@@ -284,7 +282,6 @@
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 - [mrjavadseydi/telegram-webproxy-worker](https://github.com/mrjavadseydi/telegram-webproxy-worker) - Serverless Telegram WEB proxy on Cloudflare Workers: one-click deploy, no VPS, no MTProxy
 - [HeyPuter/everything](https://github.com/HeyPuter/everything) - We're rebuilding and open-sourcing the world’s software from scratch.
-- [tangyoha/telegram_media_downloader](https://github.com/tangyoha/telegram_media_downloader) - 基于Dineshkarthik的项目， 电报视频下载，电报资源下载，跨平台，支持web查看下载进度 ，支持bot下发指令下载，支持下载已经加入的私有群但是限制下载的资源， telegram media download,Download media files from a telegram conversation/chat/channel up to 2GiB per file
 - [moghadam-pro/media-relay-bot](https://github.com/moghadam-pro/media-relay-bot) - A private-first Telegram media relay that turns supported social-media post URLs into temporary direct-download links.
 - [Hamed-Gharghi/Cloudflare-Telegram-bot-builder](https://github.com/Hamed-Gharghi/Cloudflare-Telegram-bot-builder) - HG-TeleFlare: Build Telegram bots without code. Zero-config, self-bootstrapping Cloudflare Workers with D1, KV, and visual rule builder. Deploy in 60s. ⚡
 - [sadatrahman3/Universal-Video-Downloader](https://github.com/sadatrahman3/Universal-Video-Downloader) - 
@@ -346,7 +343,7 @@
 - [wjclub/telegram-bot-removekeyboard](https://github.com/wjclub/telegram-bot-removekeyboard) - Telegram bot to remove nasty keyboards from groups. https://t.me/RemoveKeyboardBot
 - [kodjunkie/beetube-bot](https://github.com/kodjunkie/beetube-bot) - 🤖 A telegram bot for music, movies, anime, torrent, EDM tracks, series downloads, files, and more...
 - [AkhileshNS/heroku-deploy](https://github.com/AkhileshNS/heroku-deploy) - A simple github action that dynamically deploys an app to heroku
-- [yarnpkg/yarn](https://github.com/yarnpkg/yarn) - The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry
+- [yarnpkg/yarn](https://github.com/yarnpkg/yarn) - The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/zpm
 - [backmeupplz/voicy](https://github.com/backmeupplz/voicy) - Voicy (@voicybot): a Telegram bot that turns voice messages into text in groups and private chats
 
 ## Jupyter Notebook 
@@ -408,6 +405,7 @@
 
 ## Kotlin 
 
+- [saha-likhon/Nabbo](https://github.com/saha-likhon/Nabbo) - Nabbo v0.2.3 Beta — a simple, fast video and audio downloader for Android. Paste a link, pick quality, download.
 - [soubhagyajit/Android-Webcam-Project](https://github.com/soubhagyajit/Android-Webcam-Project) - Webcam Application and Client software to use any smartphone as webcam.
 - [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) - Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
 - [okeydw/SoundCloud-Android](https://github.com/okeydw/SoundCloud-Android) - 🎵 Лучший неофициальный SoundCloud мультиплатформенный клиент  | БЕЗ РЕКЛАМЫ | БЕЗ КАПЧИ | БЕЗ ЦЕНЗУРЫ | ДОСТУПНО В РОССИИ
@@ -436,10 +434,11 @@
 - [fhes-tus/Vern-TTS](https://github.com/fhes-tus/Vern-TTS) - An offline zero subscription, zero ads free TTS app for android and desktop
 - [Lanzkila/KirinDL](https://github.com/Lanzkila/KirinDL) - KirinDL - based on SealPlus. but with GalleryDL
 - [Lanzkila/KirinYT](https://github.com/Lanzkila/KirinYT) - Full-featured audio/video downloader for Android using yt-dlp
-- [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ A modern interface, versatile Android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1700+ other sites in their original quality and formats.
+- [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ A modern, versatile android app to save videos, audio, stories, images, and playlists from YT, Instagram, and 1700+ sites in their original quality with synced lyrics, a built-in video and mu
 - [sosauce/Chocola](https://github.com/sosauce/Chocola) - 🍫 Chocola is a cute and powerful offline music player for Android!
 - [zt-Fang/EyeOpener-Translator](https://github.com/zt-Fang/EyeOpener-Translator) - Real-time speech translation for Android: a floating subtitle layer over any app. 41 languages, on-device ASR (sherpa-onnx / Vosk), offline / cloud / LLM translation.
 - [R-Dilipkumar/LiveSub-Offline-Translator](https://github.com/R-Dilipkumar/LiveSub-Offline-Translator) - LiveSub — local, privacy-first live subtitles and translation for any app on Android. On-device speech recognition (Sherpa-ONNX) and translation (ML Kit) in a floating overlay. Runs offline with zero 
+- [notune/android_transcribe_app](https://github.com/notune/android_transcribe_app) - Offline voice input keyboard & live subtitle tool for Android
 - [marodriguezd/Aura-Transcribe](https://github.com/marodriguezd/Aura-Transcribe) - Aura Transcribe keyboard & live subtitle tool for Android
 - [chartmann1590/LiveTranscribe-Android](https://github.com/chartmann1590/LiveTranscribe-Android) - Live android transcription app
 - [michaloblastni/LiveOfflineTranscribe](https://github.com/michaloblastni/LiveOfflineTranscribe) - A simple, accessible and offline real-time transcription app for Android.
@@ -704,6 +703,7 @@
 - [anthony591561-bit/Mux-Sub](https://github.com/anthony591561-bit/Mux-Sub) - Automate the muxing of subtitles, fonts, chapters, and metadata into video files using FFmpeg.
 - [awesomo913/VideoTranscriber](https://github.com/awesomo913/VideoTranscriber) - Free, open-source, offline video & audio transcription for Windows. Drop in a file, get a text transcript — nothing leaves your PC.
 - [D-Deadric-C/telecloud](https://github.com/D-Deadric-C/telecloud) - TeleCloud is a secure Telegram-backed cloud storage web and Android app with chunked uploads, resumable downloads, sharing, and Supabase authentication.
+- [tangyoha/telegram_media_downloader](https://github.com/tangyoha/telegram_media_downloader) - telegram media download,Download media files from a telegram conversation/chat/channel up to 2GiB per file
 - [GitBib/pymkv2](https://github.com/GitBib/pymkv2) - A Python wrapper for mkvmerge. It provides support for muxing, splitting, linking, chapters, tags, and attachments through the use of mkvmerge.
 - [thehornet2002/tel2bale](https://github.com/thehornet2002/tel2bale) - A Telegram bot that forwards files to Bale.
 - [asteroid-den/dispyro](https://github.com/asteroid-den/dispyro) - Improved dispatching for Pyrogram
@@ -2829,7 +2829,7 @@
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
 - [teng-lin/rookie-cookies](https://github.com/teng-lin/rookie-cookies) - Cross-platform browser cookie extraction and decryption for Chrome, Edge, Brave, Chromium, Firefox, and Safari. Extract cookies from browser profiles and decrypt browser cookies into cookie jars using
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - A curated list of Rust code and resources.
-- [erfnemati/mirza](https://github.com/erfnemati/mirza) - Open-source voice typing and speech-to-text for any app on Windows, macOS, Linux, and Android. Bring your own Soniox, OpenAI, or ElevenLabs API key.
+- [erfnemati/mirza](https://github.com/erfnemati/mirza) - Free, open-source voice typing for any app on Windows, macOS, Linux and Android. Use your own speech API key, from about $0.12 per audio hour.
 - [AldaronLau/pookie](https://github.com/AldaronLau/pookie) - Load cookies from your web browsers (fork of archived rookie crate)
 - [gyroflow/mp4-merge](https://github.com/gyroflow/mp4-merge) - A tool and library to losslessly join multiple .mp4 files shot with same camera and settings
 - [alenpaulvarghese/lazy-zip](https://github.com/alenpaulvarghese/lazy-zip) - Browse a remote ZIP archive by URL and download only the files you pick, using HTTP Range requests. Desktop app for Windows, macOS and Linux.
