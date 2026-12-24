@@ -38,7 +38,6 @@
 - [SWIG](#swig)
 - [Shell](#shell)
 - [Smalltalk](#smalltalk)
-- [Svelte](#svelte)
 - [Swift](#swift)
 - [TSQL](#tsql)
 - [Tcl](#tcl)
@@ -277,11 +276,14 @@
 
 ## JavaScript 
 
+- [SentinelBotsLabs/telegram-serverless-bot](https://github.com/SentinelBotsLabs/telegram-serverless-bot) - Production-ready Telegram Bot & Mini App Starter Template in pure JavaScript (Node.js ESM) — run bots free on Telegram Serverless (@tgcloud/cli@0.3.0).
+- [sidwiskers/gramless](https://github.com/sidwiskers/gramless) - Ultra-fast, zero-dependency, transactional Telegram Serverless framework engineered for TGCloud and V8 isolates
 - [gildas-lormeau/SingleFile](https://github.com/gildas-lormeau/SingleFile) - Web Extension for saving a faithful copy of a complete web page in a single HTML file
 - [Incognito-Coder/tx-ui](https://github.com/Incognito-Coder/tx-ui) - Advanced Xray Panel Support Multi Protocols and External Nodes
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) - Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 - [mrjavadseydi/telegram-webproxy-worker](https://github.com/mrjavadseydi/telegram-webproxy-worker) - Serverless Telegram WEB proxy on Cloudflare Workers: one-click deploy, no VPS, no MTProxy
 - [HeyPuter/everything](https://github.com/HeyPuter/everything) - We're rebuilding and open-sourcing the world’s software from scratch.
+- [viperadnan-git/chathop](https://github.com/viperadnan-git/chathop) - Forwards messages from one chat to others. Each destination gets its own filters and caption rules. Runs on Telegram Serverless — no host, no database.
 - [moghadam-pro/media-relay-bot](https://github.com/moghadam-pro/media-relay-bot) - A private-first Telegram media relay that turns supported social-media post URLs into temporary direct-download links.
 - [Hamed-Gharghi/Cloudflare-Telegram-bot-builder](https://github.com/Hamed-Gharghi/Cloudflare-Telegram-bot-builder) - HG-TeleFlare: Build Telegram bots without code. Zero-config, self-bootstrapping Cloudflare Workers with D1, KV, and visual rule builder. Deploy in 60s. ⚡
 - [sadatrahman3/Universal-Video-Downloader](https://github.com/sadatrahman3/Universal-Video-Downloader) - 
@@ -405,7 +407,7 @@
 
 ## Kotlin 
 
-- [saha-likhon/Nabbo](https://github.com/saha-likhon/Nabbo) - Nabbo v0.2.3 Beta — a simple, fast video and audio downloader for Android. Paste a link, pick quality, download.
+- [saha-likhon/Nabbo](https://github.com/saha-likhon/Nabbo) - Nabbo v0.2.4 Beta — free open-source video & audio downloader for Android. Grab any video. Keep it forever.
 - [soubhagyajit/Android-Webcam-Project](https://github.com/soubhagyajit/Android-Webcam-Project) - Webcam Application and Client software to use any smartphone as webcam.
 - [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) - Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
 - [okeydw/SoundCloud-Android](https://github.com/okeydw/SoundCloud-Android) - 🎵 Лучший неофициальный SoundCloud мультиплатформенный клиент  | БЕЗ РЕКЛАМЫ | БЕЗ КАПЧИ | БЕЗ ЦЕНЗУРЫ | ДОСТУПНО В РОССИИ
@@ -413,7 +415,7 @@
 - [prof18/RSS-Parser](https://github.com/prof18/RSS-Parser) - Kotlin Multiplatform library for parsing RSS, Atom, and RDF feeds on Android, iOS, macOS, tvOS, watchOS, JVM, JS, and Wasm.
 - [aallam/openai-kotlin](https://github.com/aallam/openai-kotlin) - OpenAI API client for Kotlin with multiplatform and coroutines capabilities.
 - [tirthsaraiya29/Inferra](https://github.com/tirthsaraiya29/Inferra) - Huggingface wrapper and model selector
-- [R-Dilipkumar/rodeai](https://github.com/R-Dilipkumar/rodeai) - Ask your phone for something it can't do yet, and it builds the tool itself. An Android harness with a local LLM as the brain: it combines small actions, tries them, and saves what worked as a new too
+- [R-Dilipkumar/rodeai](https://github.com/R-Dilipkumar/rodeai) - Rodeai — local, privacy-first AI assistant and phone agent for Android. Chat with an on-device LLM (llama.cpp, any GGUF model that fits), or let it operate your phone through Shizuku and build its own
 - [kyra-labs/pingogram-android](https://github.com/kyra-labs/pingogram-android) - Pingogram: a fast, private client for your Telegram account in Material 3 Expressive design. Kotlin, Jetpack Compose and TDLib. No ads, no analytics. Unofficial, not affiliated with Telegram. GPL-3.0.
 - [Sir-MmD/dataproxy](https://github.com/Sir-MmD/dataproxy) - Turn your Android phone into a SOCKS5 proxy whose traffic always goes out over mobile data
 - [Ahmed-Abousaif/Omnidroid](https://github.com/Ahmed-Abousaif/Omnidroid) - All in one emulator on Android!
@@ -829,7 +831,7 @@
 - [JR3IS/Batch-Audio-Tagger](https://github.com/JR3IS/Batch-Audio-Tagger) - A python script to add metadata to multiple audio files at once using pytaglib.
 - [TelegramPlayground/PyroTGFork](https://github.com/TelegramPlayground/PyroTGFork) - PyroGram (https://github.com/pyrogram/pyrogram) FORK | Telegram MTProto API framework in Python for users and bots
 - [lunaticsm/catbox-uploader](https://github.com/lunaticsm/catbox-uploader) - Catbox Uploader is a simple Python library to upload files and URLs to Catbox.moe.
-- [supermihi/pytaglib](https://github.com/supermihi/pytaglib) - Python audio tagging library
+- [supermihi/pytaglib](https://github.com/supermihi/pytaglib) - Fast, simple Python library for reading and writing audio metadata (tags) in MP3, FLAC, Ogg, MP4 and many more formats
 - [alvarobartt/python-package-template](https://github.com/alvarobartt/python-package-template) - 🎈 A Python package template using pyproject.toml, hatch, pre-commit, black, ruff, and mkdocs.
 - [clbarnes/extreqs](https://github.com/clbarnes/extreqs) - Parse python requirements.txt files into setuptools extras
 - [IanHopkinson/mypackage](https://github.com/IanHopkinson/mypackage) - A demonstration project to show the layout for a Python package
@@ -2823,10 +2825,10 @@
 - [sp-yduck/overlaysubs](https://github.com/sp-yduck/overlaysubs) - A desktop app that transcribes and translates any audio playing on your PC in real time and shows the result as an overlay of subtitles.
 - [pykeio/ort](https://github.com/pykeio/ort) - Fast ML inference for ONNX models in Rust
 - [Xnick417x/Hatch](https://github.com/Xnick417x/Hatch) - Hatch - HatchZip for Android — Material 3 Android file manager & in-place archive extractor built on HatchZip
-- [jessielw/FrameForge](https://github.com/jessielw/FrameForge) - A CLI that utilizes VapourSynth to generator frame accurate comparison images
+- [jessielw/FrameForge](https://github.com/jessielw/FrameForge) - CLI that generates frame accurate comparison images
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
+- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers
 - [teng-lin/rookie-cookies](https://github.com/teng-lin/rookie-cookies) - Cross-platform browser cookie extraction and decryption for Chrome, Edge, Brave, Chromium, Firefox, and Safari. Extract cookies from browser profiles and decrypt browser cookies into cookie jars using
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - A curated list of Rust code and resources.
 - [erfnemati/mirza](https://github.com/erfnemati/mirza) - Free, open-source voice typing for any app on Windows, macOS, Linux and Android. Use your own speech API key, from about $0.12 per audio hour.
@@ -2921,10 +2923,6 @@
 
 - [ArdeshirV/SpringAvestanEditor](https://github.com/ArdeshirV/SpringAvestanEditor) - Avestan language text editor
 
-## Svelte 
-
-- [viperadnan-git/chathop](https://github.com/viperadnan-git/chathop) - Forwards messages from one chat to others. Each destination gets its own filters and caption rules. Runs on Telegram Serverless — no host, no database.
-
 ## Swift 
 
 - [saeid-h/ketab-ocr-apps](https://github.com/saeid-h/ketab-ocr-apps) - Persian OCR apps for Android, Windows, desktop Python, macOS and iOS, built on the Ketab OCR models — offline, on-device
@@ -2940,6 +2938,7 @@
 
 ## TypeScript 
 
+- [puregram/puregram](https://github.com/puregram/puregram) - powerful and modern telegram bot api sdk for node.js and typescript 😁
 - [Kaos599/Maglev](https://github.com/Kaos599/Maglev) - Download anything on Android: a free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subti
 - [XDcobra/react-native-sherpa-onnx](https://github.com/XDcobra/react-native-sherpa-onnx) - React Native TurboModule for Sherpa-ONNX offline on-device Speech Processing (STT/TTS/Diarization/VAD) completely offline on the device. Support for Android & iOS
 - [rockbenben/subtitle-translator](https://github.com/rockbenben/subtitle-translator) - Translate a whole season of subtitles in one pass — .srt/.ass/.vtt/.lrc, 130+ languages, 28 LLM providers, timing untouched ｜ 整季字幕一次译完，时轴不动，支持 130+ 语言
