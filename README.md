@@ -149,10 +149,11 @@
 
 ## Go 
 
+- [DeNelli-Go/go-gram](https://github.com/DeNelli-Go/go-gram) - An unofficial Telegram MTProto client for Go. Bots, user accounts and secret chats, standard library only.
 - [Sir-MmD/dns-ui](https://github.com/Sir-MmD/dns-ui) - Smart DNS server panel
 - [tarampampam/video-dl-bot](https://github.com/tarampampam/video-dl-bot) - 🤖 A Telegram bot for downloading videos from various platforms directly within Telegram
 - [Incognito-Coder/passwall-android](https://github.com/Incognito-Coder/passwall-android) - OpenWrt Passwall-style transparent proxy module for Android (Magisk/KernelSU) powered by Xray-core
-- [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData) - Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.
+- [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData) - Decrypt and export passwords, cookies, history and more from all major browsers on Windows, macOS and Linux.
 - [ACAne0320/Tomoru](https://github.com/ACAne0320/Tomoru) - Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux, running locally or in the cloud.
 - [ahbanavi/sms-cleaner](https://github.com/ahbanavi/sms-cleaner) - Keeps an Android Google Messages SMS inbox clean: blocks spam, removes offers, archives notices
 - [net-merge/net-merge](https://github.com/net-merge/net-merge) - Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers
@@ -251,6 +252,7 @@
 
 ## Java 
 
+- [iMiKED/TopicsGram-X](https://github.com/iMiKED/TopicsGram-X) - The main repository of TopicsGram - Telegram X fork with topics and articles support.
 - [jarvis2f/telegram-files](https://github.com/jarvis2f/telegram-files) - A self-hosted Telegram file downloader for continuous, stable, and unattended downloads.
 - [deepcodecreate/lumenstore](https://github.com/deepcodecreate/lumenstore) - Find, install and update open-source Android apps straight from their source
 - [deepcodecreate/Dc-Dns-Changer](https://github.com/deepcodecreate/Dc-Dns-Changer) - A high-speed DNS connection!
@@ -264,7 +266,6 @@
 - [CodeBySonu95/VoxSherpa-TTS](https://github.com/CodeBySonu95/VoxSherpa-TTS) - 🎙️ VoxSherpa TTS   Offline Neural Text-to-Speech Engine for Android  ⚡ Sherpa-ONNX powered   🔊 Natural voice synthesis   📱 Fully offline processing   🚀 No cloud • No limits
 - [w-coding/hanban_borina](https://github.com/w-coding/hanban_borina) - فەرهەنگی کوردی فارسی هەنبانبۆرینە
 - [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X) - The main repository of Telegram X — official alternative Telegram client for Android.
-- [Team-xManager/xManager](https://github.com/Team-xManager/xManager) - Ad-Free, New Features & Freedom
 - [PatrickAlex2019/ApkEditor](https://github.com/PatrickAlex2019/ApkEditor) - Used for APP reverse compilation, APK localization, APK cracking, APK signature...
 - [oussamabonnor1/TelegramClone](https://github.com/oussamabonnor1/TelegramClone) - JetGram is an open source desktop app Telegram clone made with JavaFx.
 - [jitnegii/Telegram-bot](https://github.com/jitnegii/Telegram-bot) - Telegram bot to download songs from Spotify and YouTube URL.
@@ -276,6 +277,9 @@
 
 ## JavaScript 
 
+- [Soebb/TG-Serverless-Bots](https://github.com/Soebb/TG-Serverless-Bots) - Ready-to-use Telegram bots for Telegram's serverless environment — no dedicated hosting required.
+- [Soebb/TelegramServerless-Emulator](https://github.com/Soebb/TelegramServerless-Emulator) - Unofficial local test harness inspired by Telegram Serverless.
+- [DeNelli-Go/TGCustomBatchStore](https://github.com/DeNelli-Go/TGCustomBatchStore) - A Telegram file store written in moss: keep a message, share a link that does not expire, and change every setting inside the bot.
 - [SentinelBotsLabs/telegram-serverless-bot](https://github.com/SentinelBotsLabs/telegram-serverless-bot) - Production-ready Telegram Bot & Mini App Starter Template in pure JavaScript (Node.js ESM) — run bots free on Telegram Serverless (@tgcloud/cli@0.3.0).
 - [sidwiskers/gramless](https://github.com/sidwiskers/gramless) - Ultra-fast, zero-dependency, transactional Telegram Serverless framework engineered for TGCloud and V8 isolates
 - [gildas-lormeau/SingleFile](https://github.com/gildas-lormeau/SingleFile) - Web Extension for saving a faithful copy of a complete web page in a single HTML file
@@ -300,6 +304,7 @@
 - [bypass-vip/bypass.vip](https://github.com/bypass-vip/bypass.vip) - The #1 Linkvertise bypasser is back!
 - [justpy-org/justpy](https://github.com/justpy-org/justpy) - An object oriented high-level Python Web Framework that requires no frontend programming
 - [tuhinpal/imdb-api](https://github.com/tuhinpal/imdb-api) - Serverless IMDB API powered by Cloudflare Worker
+- [PabloLec/website-to-gif](https://github.com/PabloLec/website-to-gif) - Show your website in your README. Always up to date.
 - [AnotiaWang/AntiChannelSpammersBot](https://github.com/AnotiaWang/AntiChannelSpammersBot) - A Telegram bot that can delete messages from users appearing as channels, also messages from anonymous admins and the linked channels.
 - [chankitsaini/InstaChat](https://github.com/chankitsaini/InstaChat) - 
 - [parnexcodes/yt-dl-api](https://github.com/parnexcodes/yt-dl-api) - A Youtube-DL API Made in NodeJS.
@@ -463,6 +468,7 @@
 - [woheller69/ttsEngine](https://github.com/woheller69/ttsEngine) - 
 - [amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager) - A Download Manager that speeds up your downloads
 - [GFW-knocker/MahsaNG](https://github.com/GFW-knocker/MahsaNG) - a V2RayNG with Fragment , DoH , Rotating Configs , & free VPN servers
+- [Team-xManager/xManager](https://github.com/Team-xManager/xManager) - Ad-Free, New Features & Freedom
 - [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) - Full-featured audio/video downloader for Android using yt-dlp
 - [mobad/tts-server-android](https://github.com/mobad/tts-server-android) - 这是一个Android系统TTS应用，内置微软演示接口，可自定义HTTP请求，可导入其他本地TTS引擎，以及根据中文双引号的简单旁白/对话识别朗读 ，还有自动重试，备用配置，文本替换等更多功能。
 - [ankidroid/Anki-Android](https://github.com/ankidroid/Anki-Android) - AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.
@@ -626,6 +632,8 @@
 
 ## Python 
 
+- [Soebb/PyWebArchive](https://github.com/Soebb/PyWebArchive) - Create self-contained, offline-friendly HTML archives of web pages from Python.
+- [DeNelli-Go/py-gram](https://github.com/DeNelli-Go/py-gram) - An unofficial asyncio Telegram MTProto client for Python, with a Pyrogram-style API. Early days, but login, messages and media work.
 - [MrAnter/telegram-upload](https://github.com/MrAnter/telegram-upload) - Upload and download files from Telegram up to 4 GiB using your account
 - [MovinVinusandha/telegram-upload-next](https://github.com/MovinVinusandha/telegram-upload-next) - Upload and download files from Telegram up to 4 GiB using your account
 - [jotonedev/tgup](https://github.com/jotonedev/tgup) - Upload files to Telegram using your account.
@@ -757,7 +765,6 @@
 - [Cyberdrop-DL/cyberdrop-dl](https://github.com/Cyberdrop-DL/cyberdrop-dl) - Bulk asynchronous downloader for multiple file hosts
 - [rjriajul/wzgram](https://github.com/rjriajul/wzgram) - WZGram : A high-performance Pyrogram fork, modernized for speed, efficiency, and the latest Telegram API.
 - [Linuxmaster14/TGForwarder](https://github.com/Linuxmaster14/TGForwarder) - TGForwarder is a self-hosted message forwarding tool for Telegram. It uses your bot token to monitor a source chat (channel, group, or private) and forwards all messages to a specified destination. Pe
-- [GeiserX/Archive-TG](https://github.com/GeiserX/Archive-TG) - Own your Telegram history. Automated, incremental backups with a local web viewer that feels just like the real app. Docker-ready and supports public chat sharing
 - [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) - Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
 - [timminator/PaddleOCR-Standalone](https://github.com/timminator/PaddleOCR-Standalone) - Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. Now as a standalone exe
 - [DevURANIUM/Saveit](https://github.com/DevURANIUM/Saveit) - This script automatically saves timed (self-destructing) photos in Telegram chats before they disappear. It efficiently detects and stores these images, providing a backup solution for users who want 
@@ -1356,7 +1363,6 @@
 - [ToshY/mkvexport](https://github.com/ToshY/mkvexport) - A command-line utility for extracting attachments (subtitles, fonts and chapters) of MKV files.
 - [danielhoherd/plexdl](https://github.com/danielhoherd/plexdl) - A plex direct downloader, with an emphasis on fetching media that has not been modified.
 - [noprobelm/tempy](https://github.com/noprobelm/tempy) - A simple, visually pleasing weather report in your terminal.
-- [PabloLec/website-to-gif](https://github.com/PabloLec/website-to-gif) - GitHub Action to turn your website into a GIF :camera:
 - [PabloLec/RecoverPy](https://github.com/PabloLec/RecoverPy) - Interactively find and recover deleted or :point_right: overwritten :point_left: files from your terminal
 - [niradler/simple-image-editor](https://github.com/niradler/simple-image-editor) - 
 - [redboo/tgbot_rmbg](https://github.com/redboo/tgbot_rmbg) - 
@@ -2828,7 +2834,7 @@
 - [jessielw/FrameForge](https://github.com/jessielw/FrameForge) - CLI that generates frame accurate comparison images
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers
+- [libracoder/kiri](https://github.com/libracoder/kiri) - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
 - [teng-lin/rookie-cookies](https://github.com/teng-lin/rookie-cookies) - Cross-platform browser cookie extraction and decryption for Chrome, Edge, Brave, Chromium, Firefox, and Safari. Extract cookies from browser profiles and decrypt browser cookies into cookie jars using
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - A curated list of Rust code and resources.
 - [erfnemati/mirza](https://github.com/erfnemati/mirza) - Free, open-source voice typing for any app on Windows, macOS, Linux and Android. Use your own speech API key, from about $0.12 per audio hour.
@@ -2844,6 +2850,7 @@
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [bugbakery/transcribee](https://github.com/bugbakery/transcribee) - open source audio and video transcription software
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping
+- [GeiserX/Archive-TG](https://github.com/GeiserX/Archive-TG) - Own your Telegram history. Automated, incremental backups with a local web viewer that feels just like the real app. Docker-ready and supports public chat sharing
 - [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
 - [zackees/running-process](https://github.com/zackees/running-process) - A python subprocess replacement written in rust - track zombie processes, launch PTY and more
 - [persian-rust/book](https://github.com/persian-rust/book) - The Rust Programming Language Book - Persian Edition
