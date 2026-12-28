@@ -93,6 +93,7 @@
 
 ## C++ 
 
+- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) - A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.
 - [omicronapps/7-Zip-JBinding-4Android](https://github.com/omicronapps/7-Zip-JBinding-4Android) - Android Java wrapper for 7z archiver engine
 - [iMiKED/apk-icon-editor](https://github.com/iMiKED/apk-icon-editor) - APK editor to easily change APK icons, name and version (fork)
 - [handy-computer/transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) - ggml speech-to-text inference for 16+ model families
@@ -434,7 +435,7 @@
 - [mallahyari/tiny-ava](https://github.com/mallahyari/tiny-ava) - tiny-ava: 4.5M-parameter Persian (Farsi) TTS models (PyTorch & ONNX, 24 kHz, 38-77x real-time on CPU)
 - [Soebb/Persian-spellchecker-app](https://github.com/Soebb/Persian-spellchecker-app) - An Android app for correcting Persian text with the Nevise Hugging Face Space.
 - [code3-dev/CCloud](https://github.com/code3-dev/CCloud) - Android movie streaming application — completely free and ad-free.
-- [MaheshTechnicals/Sealplus](https://github.com/MaheshTechnicals/Sealplus) - Seal Plus - Your go-to Android app for downloading videos & audio from YouTube, Instagram, TikTok, and 1000+ platforms! Features stunning Gradient Dark theme, auto-updates, and modern Material Design 
+- [MaheshTechnicals/Sealplus](https://github.com/MaheshTechnicals/Sealplus) - Download videos, music and subtitles from YouTube, Instagram, TikTok and 1000+ other sites on Android. With an in-app browser that finds videos, fast downloads in parts, playlists, proxies and App Loc
 - [darshanparajuli/LogcatReader](https://github.com/darshanparajuli/LogcatReader) - A simple app for viewing logcat logs on an android device.
 - [Soebb/MoveMusic](https://github.com/Soebb/MoveMusic) - A free, offline Android music-player with a one-action Move to playlist operation.
 - [tazztone/losslesscut-android](https://github.com/tazztone/losslesscut-android) - LosslessCut is an editor Android app that cuts video and audio losslessly.
@@ -444,7 +445,7 @@
 - [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ A modern, versatile android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1700+ sites in their original quality with synced lyrics, a built-in video a
 - [sosauce/Chocola](https://github.com/sosauce/Chocola) - 🍫 Chocola is a cute and powerful offline music player for Android!
 - [zt-Fang/EyeOpener-Translator](https://github.com/zt-Fang/EyeOpener-Translator) - Real-time speech translation for Android: a floating subtitle layer over any app. 41 languages, on-device ASR (sherpa-onnx / Vosk), offline / cloud / LLM translation.
-- [R-Dilipkumar/LiveSub-Offline-Translator](https://github.com/R-Dilipkumar/LiveSub-Offline-Translator) - LiveSub — local, privacy-first live subtitles and translation for any app on Android. On-device speech recognition (Sherpa-ONNX) and translation (ML Kit) in a floating overlay. Runs offline, and what 
+- [R-Dilipkumar/LiveSub-Offline-Translator](https://github.com/R-Dilipkumar/LiveSub-Offline-Translator) - LiveSub — local, privacy-first live subtitles and translation for any app on Android. On-device speech recognition (Sherpa-ONNX) and translation (VoxNexus, ML Kit) in a floating overlay. Runs offline,
 - [notune/android_transcribe_app](https://github.com/notune/android_transcribe_app) - Offline voice input keyboard & live subtitle tool for Android
 - [marodriguezd/Aura-Transcribe](https://github.com/marodriguezd/Aura-Transcribe) - Aura Transcribe keyboard & live subtitle tool for Android
 - [chartmann1590/LiveTranscribe-Android](https://github.com/chartmann1590/LiveTranscribe-Android) - Live android transcription app
@@ -502,6 +503,7 @@
 - [zxcloli666/SoundCloud-Desktop-EN](https://github.com/zxcloli666/SoundCloud-Desktop-EN) - 🎵 The best unofficial SoundCloud desktop app for Windows, Linux & macOS | No ads | No captcha | No restrictions
 - [alphacep/awesome-speech](https://github.com/alphacep/awesome-speech) - Resources that make every language unique
 - [ishandutta2007/Awesome-Text-to-Speech](https://github.com/ishandutta2007/Awesome-Text-to-Speech) - 🎤 A curated list of the latest and most influential tools, models, and resources in the Text-to-Speech sector. 🌟 Star if you like it!  🌟
+- [Kekobade/Easydl](https://github.com/Kekobade/Easydl) - Easydl Is a Cool CLI Based Downloader, that makes you Download Your Every Use Platform. Like Youtube, Spicetify And Soundcloud. It Downloads Video/Music (MP3, MP4, Flac, etc).
 - [ae9is/subtitle-anything](https://github.com/ae9is/subtitle-anything) - Add AI generated subtitles to any video playing in your browser!
 - [Syenar/BatchSubMux](https://github.com/Syenar/BatchSubMux) - BatchSubMux for Windows and Linux. Pairs with File Renamer by Syenar: https://gitlab.com/syenar/file-renamer
 - [ALIILAPRO/MusicFinder](https://github.com/ALIILAPRO/MusicFinder) - 🎵 Music Finder is a browser extension that allows you to search for music and download tracks via a Telegram bot.
@@ -632,6 +634,7 @@
 
 ## Python 
 
+- [mYb-studio/cilla-persian-tts](https://github.com/mYb-studio/cilla-persian-tts) - 
 - [Soebb/PyWebArchive](https://github.com/Soebb/PyWebArchive) - Create self-contained, offline-friendly HTML archives of web pages from Python.
 - [DeNelli-Go/py-gram](https://github.com/DeNelli-Go/py-gram) - An unofficial asyncio Telegram MTProto client for Python, with a Pyrogram-style API. Early days, but login, messages and media work.
 - [MrAnter/telegram-upload](https://github.com/MrAnter/telegram-upload) - Upload and download files from Telegram up to 4 GiB using your account
@@ -682,7 +685,6 @@
 - [wendy7756/AI-Video-Transcriber](https://github.com/wendy7756/AI-Video-Transcriber) - Transcribe and summarize videos and podcasts using AI. Open-source, multi-platform, and supports multiple languages.
 - [amirhzd/sedabot](https://github.com/amirhzd/sedabot) - Offline Persian TTS for Windows with global hotkeys  — free, open source, MIT licensed
 - [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) - Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组
-- [Kekobade/Easydl](https://github.com/Kekobade/Easydl) - Easydl Is a Cool CLI Based Downloader, that makes you Download Your Every Use Platform. Like Youtube, Spicetify And Soundcloud. It Downloads Video/Music (MP3, MP4, Flac, etc).
 - [EchterAlsFake/Porn_Fetch](https://github.com/EchterAlsFake/Porn_Fetch) - Cross-Platform Porn Downloader that respects your privacy and is extremely configurable.
 - [n8henrie/pycookiecheat](https://github.com/n8henrie/pycookiecheat) - Borrow cookies from your browser's authenticated session for use in Python scripts.
 - [jessielw/VideoForge](https://github.com/jessielw/VideoForge) - Video Encoding WebUI
@@ -1950,7 +1952,6 @@
 - [bluec/telegram-word-bot](https://github.com/bluec/telegram-word-bot) - A simple Telegram bot that analyses a given word, built with python-telegram-bot
 - [DebNation/link-media-scraper-bot](https://github.com/DebNation/link-media-scraper-bot) - Scraper of  cyberdrop, bunkr, streamtape links, Supports Streamtape uploading, Made Using Pyrogram Framework
 - [XDBots/Word-Of-The-Day-TGBot](https://github.com/XDBots/Word-Of-The-Day-TGBot) - Warning : Not Maintained, A Telegram Bot To send Scheduled Message at every morning or any time with the word of the day with meanings and Pronounciation.
-- [ArnabXD/GmailBomber](https://github.com/ArnabXD/GmailBomber) - A Simple Tool To Bomb Emails using Your Gmail .
 - [MontyIOX/HowFarBot](https://github.com/MontyIOX/HowFarBot) - A telegram bot that determines the user's distance form a requested place utilizing the Nomatim geocoding API
 - [tgbot-collection/ytdlbot](https://github.com/tgbot-collection/ytdlbot) - Download videos from Youtube and other platforms through a Telegram Bot
 - [AulaMaroon/Proxy-Scrapper](https://github.com/AulaMaroon/Proxy-Scrapper) - 
@@ -2823,6 +2824,7 @@
 
 ## Rust 
 
+- [TargetZero1/paperbat](https://github.com/TargetZero1/paperbat) - Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.
 - [Koimsurai/Arke](https://github.com/Koimsurai/Arke) - A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
 - [sigoden/dufs](https://github.com/sigoden/dufs) - A file server that supports static serving, uploading, searching, accessing control, webdav...
 - [nabeghe/long-screenshot-desktop](https://github.com/nabeghe/long-screenshot-desktop) - Fast, lightweight Rust desktop utility for real-time scrolling screen capture and seamless vertical image stitching
