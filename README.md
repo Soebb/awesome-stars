@@ -93,7 +93,7 @@
 
 ## C++ 
 
-- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) - A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.
+- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) - Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
 - [omicronapps/7-Zip-JBinding-4Android](https://github.com/omicronapps/7-Zip-JBinding-4Android) - Android Java wrapper for 7z archiver engine
 - [iMiKED/apk-icon-editor](https://github.com/iMiKED/apk-icon-editor) - APK editor to easily change APK icons, name and version (fork)
 - [handy-computer/transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) - ggml speech-to-text inference for 16+ model families
@@ -127,6 +127,7 @@
 
 ## Dart 
 
+- [albemala/emoji-picker](https://github.com/albemala/emoji-picker) - Ejimo - Comprehensive emoji and symbol picker.
 - [DR1N0/loud-caption](https://github.com/DR1N0/loud-caption) - Offline, on-device live captions and streaming translation for Android — Chinese, English, Japanese, Korean, Cantonese. Built for people with hearing loss.
 - [code3-dev/CCloud-GUI](https://github.com/code3-dev/CCloud-GUI) - A modern, free, and unlimited Iranian Persian streaming platform.
 - [bepass-org/oblivion](https://github.com/bepass-org/oblivion) - Unofficial warp client for android
@@ -278,6 +279,8 @@
 
 ## JavaScript 
 
+- [nabeghe/telegram-bot-upminal-serverless](https://github.com/nabeghe/telegram-bot-upminal-serverless) - Telegram Serverless Managed Uploader Bot Platform (Upminal Serverless)
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 - [Soebb/TG-Serverless-Bots](https://github.com/Soebb/TG-Serverless-Bots) - Ready-to-use Telegram bots for Telegram's serverless environment — no dedicated hosting required.
 - [Soebb/TelegramServerless-Emulator](https://github.com/Soebb/TelegramServerless-Emulator) - Unofficial local test harness inspired by Telegram Serverless.
 - [DeNelli-Go/TGCustomBatchStore](https://github.com/DeNelli-Go/TGCustomBatchStore) - A Telegram file store written in moss: keep a message, share a link that does not expire, and change every setting inside the bot.
@@ -413,10 +416,10 @@
 
 ## Kotlin 
 
-- [saha-likhon/Nabbo](https://github.com/saha-likhon/Nabbo) - Nabbo v0.2.4 Beta — free open-source video & audio downloader for Android. Grab any video. Keep it forever.
+- [saha-likhon/Nabbo](https://github.com/saha-likhon/Nabbo) - Nabbo v1.0.0 Stable — free open-source video & audio downloader for Android. Grab any video. Keep it forever.
 - [soubhagyajit/Android-Webcam-Project](https://github.com/soubhagyajit/Android-Webcam-Project) - Webcam Application and Client software to use any smartphone as webcam.
 - [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) - Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
-- [okeydw/SoundCloud-Android](https://github.com/okeydw/SoundCloud-Android) - 🎵 Лучший неофициальный SoundCloud мультиплатформенный клиент  | БЕЗ РЕКЛАМЫ | БЕЗ КАПЧИ | БЕЗ ЦЕНЗУРЫ | ДОСТУПНО В РОССИИ
+- [okeydw/SoundCloud-Android](https://github.com/okeydw/SoundCloud-Android) - 🎵 Лучший неофициальный SoundCloud мультиплатформенный клиент  | БЕЗ РЕКЛАМЫ | БЕЗ ЦЕНЗУРЫ | ДОСТУПНО В РОССИИ
 - [marodriguezd/EverTranslator](https://github.com/marodriguezd/EverTranslator) - Translate text anytime and everywhere, even you are gaming!
 - [prof18/RSS-Parser](https://github.com/prof18/RSS-Parser) - Kotlin Multiplatform library for parsing RSS, Atom, and RDF feeds on Android, iOS, macOS, tvOS, watchOS, JVM, JS, and Wasm.
 - [aallam/openai-kotlin](https://github.com/aallam/openai-kotlin) - OpenAI API client for Kotlin with multiplatform and coroutines capabilities.
@@ -440,7 +443,7 @@
 - [Soebb/MoveMusic](https://github.com/Soebb/MoveMusic) - A free, offline Android music-player with a one-action Move to playlist operation.
 - [tazztone/losslesscut-android](https://github.com/tazztone/losslesscut-android) - LosslessCut is an editor Android app that cuts video and audio losslessly.
 - [fhes-tus/Vern-TTS](https://github.com/fhes-tus/Vern-TTS) - An offline zero subscription, zero ads free TTS app for android and desktop
-- [Lanzkila/KirinDL](https://github.com/Lanzkila/KirinDL) - KirinDL - based on SealPlus. but with GalleryDL
+- [Lanzkila/KirinDL](https://github.com/Lanzkila/KirinDL) - KirinDL - based on SealPlus. but with GalleryDL.
 - [Lanzkila/KirinYT](https://github.com/Lanzkila/KirinYT) - Full-featured audio/video downloader for Android using yt-dlp
 - [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) - Hazel 🍂✨ A modern, versatile android app to save videos, audio, stories, images, and playlists from YouTube, Instagram, and 1700+ sites in their original quality with synced lyrics, a built-in video a
 - [sosauce/Chocola](https://github.com/sosauce/Chocola) - 🍫 Chocola is a cute and powerful offline music player for Android!
@@ -500,6 +503,8 @@
 
 ## Others 
 
+- [distortriver/telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API library for the Blood language: every method and type, long polling, webhooks, file uploads and offline tests
+- [thegamern94-art/blood-arabic](https://github.com/thegamern94-art/blood-arabic) - Pure-Blood, zero-FFI Arabic & RTL utilities for the Blood programming language + Windows DirectWrite BiDi/RTL patch for anomalyco/blood#2076
 - [zxcloli666/SoundCloud-Desktop-EN](https://github.com/zxcloli666/SoundCloud-Desktop-EN) - 🎵 The best unofficial SoundCloud desktop app for Windows, Linux & macOS | No ads | No captcha | No restrictions
 - [alphacep/awesome-speech](https://github.com/alphacep/awesome-speech) - Resources that make every language unique
 - [ishandutta2007/Awesome-Text-to-Speech](https://github.com/ishandutta2007/Awesome-Text-to-Speech) - 🎤 A curated list of the latest and most influential tools, models, and resources in the Text-to-Speech sector. 🌟 Star if you like it!  🌟
@@ -634,6 +639,13 @@
 
 ## Python 
 
+- [Wasser1462/Qwen3-ASR-onnx](https://github.com/Wasser1462/Qwen3-ASR-onnx) - A small and simple example showing how to run Qwen3-ASR with ONNX Runtime.
+- [m4mallu/TeleForge](https://github.com/m4mallu/TeleForge) - Introducing TeleForge v1.0, a free, open-source, no-code Telegram Bot Development Studio for Windows, designed especially for beginners.
+- [dallas-ng/bsoup](https://github.com/dallas-ng/bsoup) - Beautiful Soup for Blood: parse, search, edit and output broken HTML, plus XML such as RSS and Atom feeds.
+- [kkollsga/pyblood](https://github.com/kkollsga/pyblood) - Build, bind, and package Blood programming language libraries for Python (PEP 517/660 backend + ctypes & cp311-abi3 bindings)
+- [DavidVoitenko/proxy-workbench](https://github.com/DavidVoitenko/proxy-workbench) - Free VPN and free proxies in one open-source app for Windows, macOS, Linux, Android and Android TV. On iPhone: a free profile, no computer needed. No account. Finds and checks public servers on your d
+- [voun7/CustomPaddleOCR](https://github.com/voun7/CustomPaddleOCR) - Onnx version of PaddleOCR
+- [Soebb/SubsceneAPI](https://github.com/Soebb/SubsceneAPI) - Search the Subscene V2 subtitle archive and extract individual subtitles using HTTP Range requests, without downloading the entire archive.
 - [mYb-studio/cilla-persian-tts](https://github.com/mYb-studio/cilla-persian-tts) - 
 - [Soebb/PyWebArchive](https://github.com/Soebb/PyWebArchive) - Create self-contained, offline-friendly HTML archives of web pages from Python.
 - [DeNelli-Go/py-gram](https://github.com/DeNelli-Go/py-gram) - An unofficial asyncio Telegram MTProto client for Python, with a Pyrogram-style API. Early days, but login, messages and media work.
@@ -642,7 +654,7 @@
 - [jotonedev/tgup](https://github.com/jotonedev/tgup) - Upload files to Telegram using your account.
 - [faridhafizh/image-shrinker](https://github.com/faridhafizh/image-shrinker) - A fast terminal UI (TUI) and CLI tool to compress, resize, and convert images (JPEG, WebP, PNG, AVIF) with fixed quality or target file size modes. Built with Python & Textual.
 - [faridhafizh/web-scraper](https://github.com/faridhafizh/web-scraper) - Interactive Python CLI for scraping images and videos from web pages, with optional image sharpening and compression and H.264 video re-encoding via ffmpeg.
-- [antonio-orionus/awesome-video-downloaders](https://github.com/antonio-orionus/awesome-video-downloaders) - A curated list of user-facing apps for downloading video and audio from YouTube and other sites.
+- [antonio-orionus/awesome-video-downloaders](https://github.com/antonio-orionus/awesome-video-downloaders) - Free, open-source YouTube and video downloaders for Windows, macOS, Linux and Android: yt-dlp GUIs and other apps, with a feature-by-feature comparison.
 - [M4p4/EromeDownloader](https://github.com/M4p4/EromeDownloader) - The EromeDownloader script is a compact yet powerful tool written in Python, designed to download albums from erome.com, including videos, images, and gifs.
 - [esauvisky/emingle](https://github.com/esauvisky/emingle) - Turn any long webpage/document into one infinite vertical screenshot
 - [marodriguezd/VideoSuite-TUI](https://github.com/marodriguezd/VideoSuite-TUI) - Local-first video suite for the terminal and desktop (Textual + CustomTkinter) powered by FFmpeg: clip, split, merge, and batch compress/convert.
@@ -1365,7 +1377,7 @@
 - [ToshY/mkvexport](https://github.com/ToshY/mkvexport) - A command-line utility for extracting attachments (subtitles, fonts and chapters) of MKV files.
 - [danielhoherd/plexdl](https://github.com/danielhoherd/plexdl) - A plex direct downloader, with an emphasis on fetching media that has not been modified.
 - [noprobelm/tempy](https://github.com/noprobelm/tempy) - A simple, visually pleasing weather report in your terminal.
-- [PabloLec/RecoverPy](https://github.com/PabloLec/RecoverPy) - Interactively find and recover deleted or :point_right: overwritten :point_left: files from your terminal
+- [PabloLec/RecoverPy](https://github.com/PabloLec/RecoverPy) - Search disks, partitions and disk images for lost or deleted text, on Linux, Windows and macOS
 - [niradler/simple-image-editor](https://github.com/niradler/simple-image-editor) - 
 - [redboo/tgbot_rmbg](https://github.com/redboo/tgbot_rmbg) - 
 - [Prakashdeveloper03/Image-Enhancer](https://github.com/Prakashdeveloper03/Image-Enhancer) - This repository contains source code for Image enhancer can perform various image effects created  using OpenCV.
@@ -1929,7 +1941,6 @@
 - [r0han99/activity-logger-py](https://github.com/r0han99/activity-logger-py) - A basic Activity Logging Script to keep track of your learning.
 - [msalhab96/Listen-Attend-and-Spell](https://github.com/msalhab96/Listen-Attend-and-Spell) - PyTorch implementation of Listen, Attend and Spell (LAS) speech recognition paper
 - [Jerry288/NameAPI](https://github.com/Jerry288/NameAPI) - A API that can return random names, last names, and full names.
-- [netsuileo/youtube-music-migrator](https://github.com/netsuileo/youtube-music-migrator) - A set of tools to migrate from spotify to Youtube.Music
 - [Dineshkarthik/pinterest-telegram-bot](https://github.com/Dineshkarthik/pinterest-telegram-bot) - Downloads Pinterest image from the given Pinterest shared URL and sends it back in telegram
 - [Dineshkarthik/telegram_media_downloader](https://github.com/Dineshkarthik/telegram_media_downloader) - Download media files from a telegram conversation/chat/channel up to 2GiB per file
 - [haloboy777/wav-to-pcm](https://github.com/haloboy777/wav-to-pcm) - This contains python scripts for converting wav files to pcm data for further processing.
@@ -2824,6 +2835,9 @@
 
 ## Rust 
 
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
+- [ppmpreetham/fastrapi](https://github.com/ppmpreetham/fastrapi) - ⚡FastAPI alternative for Python, but actually (~6-10x) FASTER. Written in Rust.
+- [ppmpreetham/Raddle](https://github.com/ppmpreetham/Raddle) - Gradle, but faster
 - [TargetZero1/paperbat](https://github.com/TargetZero1/paperbat) - Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.
 - [Koimsurai/Arke](https://github.com/Koimsurai/Arke) - A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
 - [sigoden/dufs](https://github.com/sigoden/dufs) - A file server that supports static serving, uploading, searching, accessing control, webdav...
@@ -2836,7 +2850,7 @@
 - [jessielw/FrameForge](https://github.com/jessielw/FrameForge) - CLI that generates frame accurate comparison images
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [teng-lin/rookie-cookies](https://github.com/teng-lin/rookie-cookies) - Cross-platform browser cookie extraction and decryption for Chrome, Edge, Brave, Chromium, Firefox, and Safari. Extract cookies from browser profiles and decrypt browser cookies into cookie jars using
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - A curated list of Rust code and resources.
 - [erfnemati/mirza](https://github.com/erfnemati/mirza) - Free, open-source voice typing for any app on Windows, macOS, Linux and Android. Use your own speech API key, from about $0.12 per audio hour.
@@ -2947,6 +2961,9 @@
 
 ## TypeScript 
 
+- [Peshkes/tgcloud-cron](https://github.com/Peshkes/tgcloud-cron) - Scheduled jobs for Telegram Serverless (tgcloud) bots, triggered by GitHub Actions or Cloudflare Cron Triggers. Includes a nightly database backup job.
+- [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) - Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.
+- [grammyjs/tgcloud](https://github.com/grammyjs/tgcloud) - TypeScript, npm packages and grammY for Telegram Serverless (tgcloud) bots
 - [puregram/puregram](https://github.com/puregram/puregram) - powerful and modern telegram bot api sdk for node.js and typescript 😁
 - [Kaos599/Maglev](https://github.com/Kaos599/Maglev) - Download anything on Android: a free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subti
 - [XDcobra/react-native-sherpa-onnx](https://github.com/XDcobra/react-native-sherpa-onnx) - React Native TurboModule for Sherpa-ONNX offline on-device Speech Processing (STT/TTS/Diarization/VAD) completely offline on the device. Support for Android & iOS
@@ -2954,7 +2971,7 @@
 - [rojvv/rast-obsidian](https://github.com/rojvv/rast-obsidian) - 
 - [mallahyari/cilla-apps](https://github.com/mallahyari/cilla-apps) - Local-first Persian voice applications built with Cilla Mini (18.2M Persian TTS)
 - [kanilabs/Zimanyar](https://github.com/kanilabs/Zimanyar) - Offline grammar checker and teacher for Kurdish (Sorani and Kurmanji), built on zimankit: browser extension, Linux app, CLI and web, with two 23-lesson courses and maps of the Kurdish varieties.
-- [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) - The open-source CapCut alternative
+- [OpenCut-app/editor](https://github.com/OpenCut-app/editor) - The open-source CapCut alternative
 - [kubero-dev/kubero](https://github.com/kubero-dev/kubero) - A free and self-hosted PaaS alternative to Heroku / Netlify / Coolify / Vercel / Dokku / Portainer running on Kubernetes
 - [anmolkapil/plexo](https://github.com/anmolkapil/plexo) - Speed up downloads by combining multiple network connections in parallel
 - [nexmoe/VidBee](https://github.com/nexmoe/VidBee) - Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.
