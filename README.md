@@ -152,6 +152,7 @@
 ## Go 
 
 - [DeNelli-Go/go-gram](https://github.com/DeNelli-Go/go-gram) - An unofficial Telegram MTProto client for Go. Bots, user accounts and secret chats, standard library only.
+- [NightMachinery/codexsub](https://github.com/NightMachinery/codexsub) - Use GPT models through a ChatGPT subscription (Codex backend), from Python or Go
 - [Sir-MmD/dns-ui](https://github.com/Sir-MmD/dns-ui) - Smart DNS server panel
 - [tarampampam/video-dl-bot](https://github.com/tarampampam/video-dl-bot) - 🤖 A Telegram bot for downloading videos from various platforms directly within Telegram
 - [Incognito-Coder/passwall-android](https://github.com/Incognito-Coder/passwall-android) - OpenWrt Passwall-style transparent proxy module for Android (Magisk/KernelSU) powered by Xray-core
@@ -416,6 +417,7 @@
 
 ## Kotlin 
 
+- [AlphaMiro9/Voila-Speech](https://github.com/AlphaMiro9/Voila-Speech) - Voilà Speech: Offline-Spracherkennung für Android, Fork von Volla Speech
 - [saha-likhon/Nabbo](https://github.com/saha-likhon/Nabbo) - Nabbo v1.0.0 Stable — free open-source video & audio downloader for Android. Grab any video. Keep it forever.
 - [soubhagyajit/Android-Webcam-Project](https://github.com/soubhagyajit/Android-Webcam-Project) - Webcam Application and Client software to use any smartphone as webcam.
 - [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) - Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.
@@ -503,6 +505,8 @@
 
 ## Others 
 
+- [BlindMaster24/bloodmt](https://github.com/BlindMaster24/bloodmt) - Telegram MTProto client for the Blood programming language
+- [BlindMaster24/bloodgram](https://github.com/BlindMaster24/bloodgram) - Telegram Bot API framework for the Blood programming language
 - [distortriver/telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API library for the Blood language: every method and type, long polling, webhooks, file uploads and offline tests
 - [thegamern94-art/blood-arabic](https://github.com/thegamern94-art/blood-arabic) - Pure-Blood, zero-FFI Arabic & RTL utilities for the Blood programming language + Windows DirectWrite BiDi/RTL patch for anomalyco/blood#2076
 - [zxcloli666/SoundCloud-Desktop-EN](https://github.com/zxcloli666/SoundCloud-Desktop-EN) - 🎵 The best unofficial SoundCloud desktop app for Windows, Linux & macOS | No ads | No captcha | No restrictions
@@ -639,6 +643,7 @@
 
 ## Python 
 
+- [rockyfellr/small-tts](https://github.com/rockyfellr/small-tts) - Offline English text to speech in one 26 KiB Python file. No imports.
 - [Wasser1462/Qwen3-ASR-onnx](https://github.com/Wasser1462/Qwen3-ASR-onnx) - A small and simple example showing how to run Qwen3-ASR with ONNX Runtime.
 - [m4mallu/TeleForge](https://github.com/m4mallu/TeleForge) - Introducing TeleForge v1.0, a free, open-source, no-code Telegram Bot Development Studio for Windows, designed especially for beginners.
 - [dallas-ng/bsoup](https://github.com/dallas-ng/bsoup) - Beautiful Soup for Blood: parse, search, edit and output broken HTML, plus XML such as RSS and Atom feeds.
@@ -658,7 +663,6 @@
 - [M4p4/EromeDownloader](https://github.com/M4p4/EromeDownloader) - The EromeDownloader script is a compact yet powerful tool written in Python, designed to download albums from erome.com, including videos, images, and gifs.
 - [esauvisky/emingle](https://github.com/esauvisky/emingle) - Turn any long webpage/document into one infinite vertical screenshot
 - [marodriguezd/VideoSuite-TUI](https://github.com/marodriguezd/VideoSuite-TUI) - Local-first video suite for the terminal and desktop (Textual + CustomTkinter) powered by FFmpeg: clip, split, merge, and batch compress/convert.
-- [NightMachinery/codexsub](https://github.com/NightMachinery/codexsub) - Use GPT models through a ChatGPT subscription (Codex backend), from Python or Go
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 - [cher-nov/cryptg](https://github.com/cher-nov/cryptg) - Official Telethon extension to provide much faster cryptography for Telegram API requests.
 - [Kourva/AwesomeChatGPTBot](https://github.com/Kourva/AwesomeChatGPTBot) - Async pyTelegramBotAPI bot with a modular multi-provider layer, streaming, Cloudflare worker proxy, sessions, inline mode. Free, no API key.
@@ -1151,7 +1155,6 @@
 - [acheong08/Bard](https://github.com/acheong08/Bard) - Python SDK/API for reverse engineered Google Bard
 - [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) - Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup.
 - [Dadangdut33/Screen-Translate](https://github.com/Dadangdut33/Screen-Translate) - A cross-platform Screen Translator, OCR, & PDF/Epub Reader/Translator app written in Python with PyQt6 Fluent UI, supporting Tesseract, PaddleOCR, EasyOCR, Unlimited OCR, and Vision LLMs alongside onl
-- [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate) - A realtime speech transcription and translation application using Whisper OpenAI and free translation API. Interface made using Tkinter. Code written fully in Python.
 - [josch/img2pdf](https://github.com/josch/img2pdf) - mirror of https://gitlab.mister-muffin.de/josch/img2pdf for Travis and appveyor CI
 - [pikepdf/pikepdf](https://github.com/pikepdf/pikepdf) - A Python library for reading and writing PDF, powered by QPDF
 - [5yutan5/PyQtDarkTheme](https://github.com/5yutan5/PyQtDarkTheme) - A flat dark theme for PySide and PyQt.
@@ -2035,7 +2038,6 @@
 - [JMANN240/screenex](https://github.com/JMANN240/screenex) - 
 - [webdeveloperkanai/python-assistant](https://github.com/webdeveloperkanai/python-assistant) - 
 - [skd1993/instagram-saved-scraper](https://github.com/skd1993/instagram-saved-scraper) - 
-- [Amh-42/Telegram-Outline-Bot](https://github.com/Amh-42/Telegram-Outline-Bot) - 
 - [tristanhdez/Python-Projects](https://github.com/tristanhdez/Python-Projects) - Python Projects is an Open Source to enhance your python skills!
 - [BerkOztaskin/InstagramPostScheduleBot](https://github.com/BerkOztaskin/InstagramPostScheduleBot) - 
 - [asweigart/PyGetWindow](https://github.com/asweigart/PyGetWindow) - A simple, cross-platform module for obtaining GUI information on applications' windows.
@@ -2791,7 +2793,7 @@
 - [avipatilpro/FileStreamBot](https://github.com/avipatilpro/FileStreamBot) - Telegram File to Link Fastest Bot , Its Generate Direct Links Quickly
 - [Shiv-x/VCPlayBot](https://github.com/Shiv-x/VCPlayBot) - Telegram Group Music Bot Groups Music allows you to play music in your groups.
 - [Shiv-x/LaylaRobot](https://github.com/Shiv-x/LaylaRobot) - A Next-Gen modular Python3 Telegram-Bot with Anime Theme to it.
-- [m4mallu/clonebot](https://github.com/m4mallu/clonebot) - A Telegram robot can clone medias from any chat to your own chat.
+- [m4mallu/clonebot](https://github.com/m4mallu/clonebot) - A Telegram robot can clone messages from any chat to your own chat.
 - [aahnik/tgcf](https://github.com/aahnik/tgcf) - The ultimate tool to automate custom telegram message forwarding. Live-syncer, Auto-poster, backup-bot, cloner, chat-forwarder, duplicator, ... Call it whatever you like! tgcf can fulfill your custom 
 - [AbirHasan2005/Mirror-Magneto](https://github.com/AbirHasan2005/Mirror-Magneto) - Telegram Mirror Bot Source Code Modified by @AbirHasan2005
 - [AbirHasan2005/TG-String-Session](https://github.com/AbirHasan2005/TG-String-Session) - Generate String Session Using this bot. Modified by @AbirHasan2005
@@ -2835,6 +2837,8 @@
 
 ## Rust 
 
+- [Soebb/tinytranslate-android](https://github.com/Soebb/tinytranslate-android) - 
+- [dkaraush/tinytranslate](https://github.com/dkaraush/tinytranslate) - 
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 - [ppmpreetham/fastrapi](https://github.com/ppmpreetham/fastrapi) - ⚡FastAPI alternative for Python, but actually (~6-10x) FASTER. Written in Rust.
 - [ppmpreetham/Raddle](https://github.com/ppmpreetham/Raddle) - Gradle, but faster
@@ -2850,7 +2854,7 @@
 - [jessielw/FrameForge](https://github.com/jessielw/FrameForge) - CLI that generates frame accurate comparison images
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [teng-lin/rookie-cookies](https://github.com/teng-lin/rookie-cookies) - Cross-platform browser cookie extraction and decryption for Chrome, Edge, Brave, Chromium, Firefox, and Safari. Extract cookies from browser profiles and decrypt browser cookies into cookie jars using
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - A curated list of Rust code and resources.
 - [erfnemati/mirza](https://github.com/erfnemati/mirza) - Free, open-source voice typing for any app on Windows, macOS, Linux and Android. Use your own speech API key, from about $0.12 per audio hour.
@@ -2880,6 +2884,7 @@
 - [telegram-rs/telegram-bot](https://github.com/telegram-rs/telegram-bot) - Rust Library for creating a Telegram Bot
 - [chanderlud/giga-grabber](https://github.com/chanderlud/giga-grabber) - A very fast and relatively stable Mega downloader
 - [deadnews/imgup](https://github.com/deadnews/imgup) - Upload images via APIs
+- [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate) - A realtime speech transcription and translation application using Whisper OpenAI and free translation API. Interface made using Tkinter. Code written fully in Python.
 - [ferrisgram/ferrisgram](https://github.com/ferrisgram/ferrisgram) - Autogenerated wrapper for the Telegram Bot API written in Rust.
 - [kiamazi/kateb](https://github.com/kiamazi/kateb) - Install and update free Farsi fonts
 - [alenpaulvarghese/AurSearchBot](https://github.com/alenpaulvarghese/AurSearchBot) - Telegram bot for searching in Arch User Repository ( AUR ); Implemented using rust.
