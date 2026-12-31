@@ -255,6 +255,7 @@
 
 ## Java 
 
+- [yshalsager/mumli](https://github.com/yshalsager/mumli) - Mumli (مُملي) — offline speech-to-text for Android: transcribe audio, live captions and a voice keyboard, on device. Arabic + English. GPL-3.0
 - [iMiKED/TopicsGram-X](https://github.com/iMiKED/TopicsGram-X) - The main repository of TopicsGram - Telegram X fork with topics and articles support.
 - [jarvis2f/telegram-files](https://github.com/jarvis2f/telegram-files) - A self-hosted Telegram file downloader for continuous, stable, and unattended downloads.
 - [deepcodecreate/lumenstore](https://github.com/deepcodecreate/lumenstore) - Find, install and update open-source Android apps straight from their source
@@ -643,6 +644,8 @@
 
 ## Python 
 
+- [yshalsager/yt-dlp-musicless-plugin](https://github.com/yshalsager/yt-dlp-musicless-plugin) - yt-dlp postprocessor plugin that removes background music and keeps voices (Musicless), also on Android/YTDLnis
+- [yshalsager/tinyasr-python](https://github.com/yshalsager/tinyasr-python) - Python bindings and CLI for local TinyASR speech recognition
 - [rockyfellr/small-tts](https://github.com/rockyfellr/small-tts) - Offline English text to speech in one 26 KiB Python file. No imports.
 - [Wasser1462/Qwen3-ASR-onnx](https://github.com/Wasser1462/Qwen3-ASR-onnx) - A small and simple example showing how to run Qwen3-ASR with ONNX Runtime.
 - [m4mallu/TeleForge](https://github.com/m4mallu/TeleForge) - Introducing TeleForge v1.0, a free, open-source, no-code Telegram Bot Development Studio for Windows, designed especially for beginners.
@@ -796,7 +799,7 @@
 - [Soebb/VideOCR-Telegram-bot](https://github.com/Soebb/VideOCR-Telegram-bot) - Extract hardcoded subtitles from videos using PaddleOCR or GoogleLens. Supports 200+ languages.
 - [FALKON-CODE/Telegram-Mirror](https://github.com/FALKON-CODE/Telegram-Mirror) - دسترسی و دانلود محتوای کانال‌های تلگرام بدون فیلتر، مستقیم از گیتهاب(اینترنت ملی)
 - [theskumar/python-dotenv](https://github.com/theskumar/python-dotenv) - Reads key-value pairs from a .env file and can set them as environment variables. It helps in developing applications following the 12-factor principles.
-- [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) - Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other 
+- [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) - Remove visible and invisible AI watermarks from images, video, audio, text, and SVG, and strip AI provenance metadata. CLI, Python library, MCP server, and agent skill for SynthID, C2PA, and more. By 
 - [yashhere/BeautifyMP3](https://github.com/yashhere/BeautifyMP3) - A command line tool for fixing ID3 metadata and adding Album Art to MP3 songs
 - [kiriya55/VideOCRplus](https://github.com/kiriya55/VideOCRplus) - Extract hardcoded subtitles from videos via a simple GUI using machine learning. Supports 200+ languages.
 - [jamiepine/voicebox](https://github.com/jamiepine/voicebox) - The open-source AI voice studio. Clone, dictate, create.
@@ -2075,7 +2078,6 @@
 - [anasty17/mirror-leech-telegram-bot](https://github.com/anasty17/mirror-leech-telegram-bot) - Official Repository: Telegram bot which can download direct links, torrents, nzb, google drive, telegram document, any file/folder from rclone supported clouds, all yt-dlp supported sites and jdownloa
 - [mohammad3020/django-zibal](https://github.com/mohammad3020/django-zibal) - A Django app for bank payments by Zibal (https://zibal.ir/)
 - [Helias/EPUB-to-PDF](https://github.com/Helias/EPUB-to-PDF) - Telegram bot EPUB to PDF converter
-- [Saravana0910/instadpinfobot](https://github.com/Saravana0910/instadpinfobot) - to grap anyone's insta dp info
 - [amitkr-codes/Redis-Database-Manager](https://github.com/amitkr-codes/Redis-Database-Manager) - A Telegram Bot to manage Redis Database.
 - [albert-tomanek/bot-amr-downloader](https://github.com/albert-tomanek/bot-amr-downloader) - Telegram bot to download YouTube videos as highly compressed AMR audio files.
 - [Ismaeelhub/valyriadownloader_BOT](https://github.com/Ismaeelhub/valyriadownloader_BOT) - 
@@ -2458,7 +2460,7 @@
 - [AbirHasan2005/PDisk-Videos-Search](https://github.com/AbirHasan2005/PDisk-Videos-Search) - Telegram bot for searching videos in your PDisk account by @AbirHasan2005
 - [masudr4n4/ImageScraper](https://github.com/masudr4n4/ImageScraper) - This project for scaping image with movie title.
 - [dreygur/subscene-api](https://github.com/dreygur/subscene-api) - Unofficial SebScene api using Python3
-- [Diaoul/subliminal](https://github.com/Diaoul/subliminal) - Subtitles, faster than your thoughts
+- [subliminal-org/subliminal](https://github.com/subliminal-org/subliminal) - Subtitles, faster than your thoughts
 - [Matin-B/TwitterMediaDownloaderBot](https://github.com/Matin-B/TwitterMediaDownloaderBot) - Twitter Media Downloader (Telegram Bot)
 - [Matin-B/AparatgramBot](https://github.com/Matin-B/AparatgramBot) - Simple Telegram bot for direct download video from Aparat (Aparat.com)
 - [alenpaulvarghese/Web-Screenshot-Bot](https://github.com/alenpaulvarghese/Web-Screenshot-Bot) - A simple telegram bot to take screenshot of a given website and upload it to telegram
@@ -2837,12 +2839,13 @@
 
 ## Rust 
 
+- [AYMENJD/aioasr](https://github.com/AYMENJD/aioasr) - Fast, async lightweight speech-to-text for Python.  73 languages, live audio, word times and subtitles. No GPU, runs everywhere
 - [Soebb/tinytranslate-android](https://github.com/Soebb/tinytranslate-android) - 
 - [dkaraush/tinytranslate](https://github.com/dkaraush/tinytranslate) - 
-- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, 
 - [ppmpreetham/fastrapi](https://github.com/ppmpreetham/fastrapi) - ⚡FastAPI alternative for Python, but actually (~6-10x) FASTER. Written in Rust.
 - [ppmpreetham/Raddle](https://github.com/ppmpreetham/Raddle) - Gradle, but faster
-- [TargetZero1/paperbat](https://github.com/TargetZero1/paperbat) - Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.
+- [TargetZero1/paperbat](https://github.com/TargetZero1/paperbat) - Free, offline PDF editor built in pure Rust. 7.23 MB desktop app (Tauri + Leptos WASM), 46-command CLI, and 44-tool sandboxed MCP server.
 - [Koimsurai/Arke](https://github.com/Koimsurai/Arke) - A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
 - [sigoden/dufs](https://github.com/sigoden/dufs) - A file server that supports static serving, uploading, searching, accessing control, webdav...
 - [nabeghe/long-screenshot-desktop](https://github.com/nabeghe/long-screenshot-desktop) - Fast, lightweight Rust desktop utility for real-time scrolling screen capture and seamless vertical image stitching
@@ -2867,7 +2870,7 @@
 - [thevahidal/jake](https://github.com/thevahidal/jake) - 🚀 Effortlessly create and deploy your own one-link website on GitHub. A free Linktree alternative.
 - [Open-Less/openless](https://github.com/Open-Less/openless) - Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)
 - [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
-- [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+- [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [bugbakery/transcribee](https://github.com/bugbakery/transcribee) - open source audio and video transcription software
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping
 - [GeiserX/Archive-TG](https://github.com/GeiserX/Archive-TG) - Own your Telegram history. Automated, incremental backups with a local web viewer that feels just like the real app. Docker-ready and supports public chat sharing
@@ -2884,7 +2887,7 @@
 - [telegram-rs/telegram-bot](https://github.com/telegram-rs/telegram-bot) - Rust Library for creating a Telegram Bot
 - [chanderlud/giga-grabber](https://github.com/chanderlud/giga-grabber) - A very fast and relatively stable Mega downloader
 - [deadnews/imgup](https://github.com/deadnews/imgup) - Upload images via APIs
-- [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate) - A realtime speech transcription and translation application using Whisper OpenAI and free translation API. Interface made using Tkinter. Code written fully in Python.
+- [Dadangdut33/Speech-Translate](https://github.com/Dadangdut33/Speech-Translate) - A native, cross-platform desktop app for real-time speech transcription, translation, dictation, Speech-to-Speech, and batch subtitle editing. Powered by local & cloud ASR/LLM engines with a Fluent De
 - [ferrisgram/ferrisgram](https://github.com/ferrisgram/ferrisgram) - Autogenerated wrapper for the Telegram Bot API written in Rust.
 - [kiamazi/kateb](https://github.com/kiamazi/kateb) - Install and update free Farsi fonts
 - [alenpaulvarghese/AurSearchBot](https://github.com/alenpaulvarghese/AurSearchBot) - Telegram bot for searching in Arch User Repository ( AUR ); Implemented using rust.
@@ -2970,7 +2973,7 @@
 - [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) - Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.
 - [grammyjs/tgcloud](https://github.com/grammyjs/tgcloud) - TypeScript, npm packages and grammY for Telegram Serverless (tgcloud) bots
 - [puregram/puregram](https://github.com/puregram/puregram) - powerful and modern telegram bot api sdk for node.js and typescript 😁
-- [Kaos599/Maglev](https://github.com/Kaos599/Maglev) - Download anything on Android: a free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subti
+- [Kaos599/Maglev](https://github.com/Kaos599/Maglev) - Download anything on Android: fastest and free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-f
 - [XDcobra/react-native-sherpa-onnx](https://github.com/XDcobra/react-native-sherpa-onnx) - React Native TurboModule for Sherpa-ONNX offline on-device Speech Processing (STT/TTS/Diarization/VAD) completely offline on the device. Support for Android & iOS
 - [rockbenben/subtitle-translator](https://github.com/rockbenben/subtitle-translator) - Translate a whole season of subtitles in one pass — .srt/.ass/.vtt/.lrc, 130+ languages, 28 LLM providers, timing untouched ｜ 整季字幕一次译完，时轴不动，支持 130+ 语言
 - [rojvv/rast-obsidian](https://github.com/rojvv/rast-obsidian) - 
