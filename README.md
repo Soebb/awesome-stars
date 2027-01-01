@@ -418,6 +418,7 @@
 
 ## Kotlin 
 
+- [Artaherzadeh/TinyASR-for-Android](https://github.com/Artaherzadeh/TinyASR-for-Android) - Improved TinyASR for Android devices.
 - [AlphaMiro9/Voila-Speech](https://github.com/AlphaMiro9/Voila-Speech) - Voilà Speech: Offline-Spracherkennung für Android, Fork von Volla Speech
 - [saha-likhon/Nabbo](https://github.com/saha-likhon/Nabbo) - Nabbo v1.0.0 Stable — free open-source video & audio downloader for Android. Grab any video. Keep it forever.
 - [soubhagyajit/Android-Webcam-Project](https://github.com/soubhagyajit/Android-Webcam-Project) - Webcam Application and Client software to use any smartphone as webcam.
@@ -510,6 +511,7 @@
 - [BlindMaster24/bloodgram](https://github.com/BlindMaster24/bloodgram) - Telegram Bot API framework for the Blood programming language
 - [distortriver/telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API library for the Blood language: every method and type, long polling, webhooks, file uploads and offline tests
 - [thegamern94-art/blood-arabic](https://github.com/thegamern94-art/blood-arabic) - Pure-Blood, zero-FFI Arabic & RTL utilities for the Blood programming language + Windows DirectWrite BiDi/RTL patch for anomalyco/blood#2076
+- [antonio-orionus/awesome-downloaders](https://github.com/antonio-orionus/awesome-downloaders) - Free, open-source downloaders for video, music, photos and files, each one checked in its source code.
 - [zxcloli666/SoundCloud-Desktop-EN](https://github.com/zxcloli666/SoundCloud-Desktop-EN) - 🎵 The best unofficial SoundCloud desktop app for Windows, Linux & macOS | No ads | No captcha | No restrictions
 - [alphacep/awesome-speech](https://github.com/alphacep/awesome-speech) - Resources that make every language unique
 - [ishandutta2007/Awesome-Text-to-Speech](https://github.com/ishandutta2007/Awesome-Text-to-Speech) - 🎤 A curated list of the latest and most influential tools, models, and resources in the Text-to-Speech sector. 🌟 Star if you like it!  🌟
@@ -662,7 +664,6 @@
 - [jotonedev/tgup](https://github.com/jotonedev/tgup) - Upload files to Telegram using your account.
 - [faridhafizh/image-shrinker](https://github.com/faridhafizh/image-shrinker) - A fast terminal UI (TUI) and CLI tool to compress, resize, and convert images (JPEG, WebP, PNG, AVIF) with fixed quality or target file size modes. Built with Python & Textual.
 - [faridhafizh/web-scraper](https://github.com/faridhafizh/web-scraper) - Interactive Python CLI for scraping images and videos from web pages, with optional image sharpening and compression and H.264 video re-encoding via ffmpeg.
-- [antonio-orionus/awesome-video-downloaders](https://github.com/antonio-orionus/awesome-video-downloaders) - Free, open-source YouTube and video downloaders for Windows, macOS, Linux and Android: yt-dlp GUIs and other apps, with a feature-by-feature comparison.
 - [M4p4/EromeDownloader](https://github.com/M4p4/EromeDownloader) - The EromeDownloader script is a compact yet powerful tool written in Python, designed to download albums from erome.com, including videos, images, and gifs.
 - [esauvisky/emingle](https://github.com/esauvisky/emingle) - Turn any long webpage/document into one infinite vertical screenshot
 - [marodriguezd/VideoSuite-TUI](https://github.com/marodriguezd/VideoSuite-TUI) - Local-first video suite for the terminal and desktop (Textual + CustomTkinter) powered by FFmpeg: clip, split, merge, and batch compress/convert.
@@ -1248,7 +1249,7 @@
 - [Omrani-Sina/VoiceGenerator-Persian](https://github.com/Omrani-Sina/VoiceGenerator-Persian) - Voice Generator Persian
 - [0xdolan/wordcloud-for-kurdish-poems](https://github.com/0xdolan/wordcloud-for-kurdish-poems) - Word-cloud for Kurdish Poems
 - [neelabalan/GistOfGists](https://github.com/neelabalan/GistOfGists) - Creates a gist of Github Gists in markdown table
-- [talmago/spacy_ke](https://github.com/talmago/spacy_ke) - Keyword extraction with spaCy
+- [talmago/spacy-ke](https://github.com/talmago/spacy-ke) - Keyword extraction with spaCy
 - [tomchang25/whisper-auto-transcribe](https://github.com/tomchang25/whisper-auto-transcribe) - Auto transcribe tool based on whisper
 - [coala/coala](https://github.com/coala/coala) - coala provides a unified command-line interface for linting and fixing all your code, regardless of the programming languages you use.
 - [crisbal/album-splitter](https://github.com/crisbal/album-splitter) - Split single-file MP3 albums into separate tracks. Downloads from YouTube supported.
@@ -1383,7 +1384,7 @@
 - [ToshY/mkvexport](https://github.com/ToshY/mkvexport) - A command-line utility for extracting attachments (subtitles, fonts and chapters) of MKV files.
 - [danielhoherd/plexdl](https://github.com/danielhoherd/plexdl) - A plex direct downloader, with an emphasis on fetching media that has not been modified.
 - [noprobelm/tempy](https://github.com/noprobelm/tempy) - A simple, visually pleasing weather report in your terminal.
-- [PabloLec/RecoverPy](https://github.com/PabloLec/RecoverPy) - Search disks, partitions and disk images for lost or deleted text, on Linux, Windows and macOS
+- [PabloLec/RecoverPy](https://github.com/PabloLec/RecoverPy) - Search disks, partitions and disk images for lost or deleted data, on Linux, Windows and macOS
 - [niradler/simple-image-editor](https://github.com/niradler/simple-image-editor) - 
 - [redboo/tgbot_rmbg](https://github.com/redboo/tgbot_rmbg) - 
 - [Prakashdeveloper03/Image-Enhancer](https://github.com/Prakashdeveloper03/Image-Enhancer) - This repository contains source code for Image enhancer can perform various image effects created  using OpenCV.
@@ -2857,7 +2858,7 @@
 - [jessielw/FrameForge](https://github.com/jessielw/FrameForge) - CLI that generates frame accurate comparison images
 - [alenpaulvarghese/sharp-rs](https://github.com/alenpaulvarghese/sharp-rs) - High-performance image processing for Rust, powered by libvips
 - [gyroing/persian-tts-bridge](https://github.com/gyroing/persian-tts-bridge) - Modular offline Persian TTS workspace in Rust with standalone C/FFI normalizer and SentencePiece BPE tokenizer libraries
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [teng-lin/rookie-cookies](https://github.com/teng-lin/rookie-cookies) - Cross-platform browser cookie extraction and decryption for Chrome, Edge, Brave, Chromium, Firefox, and Safari. Extract cookies from browser profiles and decrypt browser cookies into cookie jars using
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - A curated list of Rust code and resources.
 - [erfnemati/mirza](https://github.com/erfnemati/mirza) - Free, open-source voice typing for any app on Windows, macOS, Linux and Android. Use your own speech API key, from about $0.12 per audio hour.
