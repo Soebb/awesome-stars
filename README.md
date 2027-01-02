@@ -361,6 +361,7 @@
 
 ## Jupyter Notebook 
 
+- [Mahdi-Razaghi/tajan](https://github.com/Mahdi-Razaghi/tajan) - 🤖 Tajan – An intelligent bilingual (Persian/English) intent recognition chatbot powered by BiLSTM deep learning. Features: offline Persian/English lemmatizer, smart data augmentation (1.8x), GUI inter
 - [Respaired/Darya_TTS](https://github.com/Respaired/Darya_TTS) - The Biggest Fastest lightest TTS you can find. (supports Persian, Russian and English)
 - [mehdihoore/TTS_TELEGRAM_BOT_WithFilesStopUser](https://github.com/mehdihoore/TTS_TELEGRAM_BOT_WithFilesStopUser) - تلگرام بات تبدیل متن به گفتار رایگان و بدون نیاز به API
 - [MahtaFetrat/ManaTTS-Persian-Speech-Dataset](https://github.com/MahtaFetrat/ManaTTS-Persian-Speech-Dataset) - ManaTTS is the largest open Persian speech dataset with 114+ hours of transcribed audio. Includes data collection pipeline and tools. Suitable for Persian text-to-speech models.
@@ -375,7 +376,6 @@
 - [MahmoudAshraf97/whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) - Automatic Speech Recognition with Speaker Diarization based on OpenAI Whisper
 - [karim23657/Persian-tts-coqui](https://github.com/karim23657/Persian-tts-coqui) - Persian/Farsi text to speech(TTS) training using coqui tts
 - [152334H/tortoise-tts-fast](https://github.com/152334H/tortoise-tts-fast) - Fast TorToiSe inference (5x or your money back!)
-- [akiomik/pilgram](https://github.com/akiomik/pilgram) - A python library for instagram filters
 - [jamesturk/jellyfish](https://github.com/jamesturk/jellyfish) - 🪼 a python library for doing approximate and phonetic matching of strings.
 - [AmirAbaskohi/Automatic-Speech-recognition-for-Speech-Assessment-of-Persian-Preschool-Children](https://github.com/AmirAbaskohi/Automatic-Speech-recognition-for-Speech-Assessment-of-Persian-Preschool-Children) - Preschool evaluation is crucial because it gives teachers and parents influential knowledge about children's growth and development. The COVID-19 pandemic has highlighted the necessity of online asses
 - [Dadmatech/FaREX](https://github.com/Dadmatech/FaREX) - Farsi Relation Extraction
@@ -646,6 +646,8 @@
 
 ## Python 
 
+- [masis-ai/masis-dub](https://github.com/masis-ai/masis-dub) - Open-source AI video dubbing: translate any video into 600+ languages in the original voices. Runs locally, with Claude, OpenAI or local LLMs.
+- [mahimairaja/tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood) - TinyASR's model in Blood and Metal - 190x Faster than realtime ( GPU Version )
 - [yshalsager/yt-dlp-musicless-plugin](https://github.com/yshalsager/yt-dlp-musicless-plugin) - yt-dlp postprocessor plugin that removes background music and keeps voices (Musicless), also on Android/YTDLnis
 - [yshalsager/tinyasr-python](https://github.com/yshalsager/tinyasr-python) - Python bindings and CLI for local TinyASR speech recognition
 - [rockyfellr/small-tts](https://github.com/rockyfellr/small-tts) - Offline English text to speech in one 26 KiB Python file. No imports.
@@ -1269,6 +1271,7 @@
 - [mrunderline/cli-progressbar](https://github.com/mrunderline/cli-progressbar) - lightweight library to print progress bar in cli
 - [p-ranav/PhotoLab](https://github.com/p-ranav/PhotoLab) - AI-Powered Photo Editor (Python, PyQt6, PyTorch)
 - [WoeUSB/WoeUSB-ng](https://github.com/WoeUSB/WoeUSB-ng) - WoeUSB-ng is a simple tool that enable you to create your own usb stick windows installer from an iso image or a real DVD. This is a rewrite of original WoeUSB.
+- [akiomik/pilgram](https://github.com/akiomik/pilgram) - A Python library that applies Instagram-style filters to Pillow images
 - [binh-vu/hugedict](https://github.com/binh-vu/hugedict) - A drop-in replacement for dictionary objects that are too big to fit in memory
 - [daijro/SearchifyX](https://github.com/daijro/SearchifyX) - Fast flashcard searcher tool
 - [somnathrakshit/geograpy3](https://github.com/somnathrakshit/geograpy3) - Extract place names from a URL or text, and add context to those names -- for example distinguishing between a country, region or city.
@@ -1584,7 +1587,6 @@
 - [Athirst1998/number_to_alphabet](https://github.com/Athirst1998/number_to_alphabet) - convert number to Persian alphabet
 - [adrian-kalinin/CheckNicknameBot](https://github.com/adrian-kalinin/CheckNicknameBot) - Telegram bot where you can check the availability of nicknames in various social networks
 - [teletips/date-time-userbot-teletips](https://github.com/teletips/date-time-userbot-teletips) - Powerful Telegram userbot to turn your PROFILE PICTURE & LAST NAME into a real time clock & to change your BIO automatically.
-- [rclakmal/tiktok-downloader](https://github.com/rclakmal/tiktok-downloader) - Downloads TikToks for users without water marks
 - [davidteather/TikTok-Api](https://github.com/davidteather/TikTok-Api) - The Unofficial TikTok API Wrapper In Python
 - [kootenpv/textsearch](https://github.com/kootenpv/textsearch) - Find strings/words in text; convenience and C speed :fireworks:
 - [spirali/elsie](https://github.com/spirali/elsie) - Python framework for making slides
